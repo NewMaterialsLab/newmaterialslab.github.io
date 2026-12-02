@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=08719e2ed1">
+    <link rel="stylesheet" href="css/main.css?v=821d10cddb">
     <script>
         document.documentElement.classList.add('js');
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -46,7 +46,11 @@
     </header>
 
     <main id="main">
-        <section class="hero">
+        <section class="hero hero--video">
+            <video class="hero__bg" autoplay muted loop playsinline preload="auto" poster="videos/hero-h.jpg" aria-hidden="true" tabindex="-1">
+                <source src="videos/hero-v.mp4" type="video/mp4" media="(max-width: 700px) and (orientation: portrait)">
+                <source src="videos/hero-h.mp4" type="video/mp4">
+            </video>
             <div class="container hero__grid">
                 <div class="hero__text">
                     <h1>Computational Materials Science</h1>
@@ -56,25 +60,28 @@
                         <a class="button" href="#now">See current work</a>
                         <a class="button button--ghost" href="downloads.html">Browse downloads</a>
                     </div>
+                    <p class="watches"><a class="watch" href="videos.html#lab" data-video="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"></path></svg>Watch the introduction, with sound<span>1:46</span></a></p>
                 </div>
-                <figure class="gb js-only">
-                    <canvas id="gb-canvas" role="img" aria-label="Animated drawing of two crystal grains meeting at a grain boundary. Atoms are coloured from hot on the left to cold on the right, and the temperature drops at the boundary."></canvas>
-                    <div class="gb__controls">
-                        <label for="gb-angle">Tilt between the two grains</label>
-                        <input type="range" id="gb-angle" min="0" max="30" step="1" value="16">
-                        <output id="gb-angle-value" for="gb-angle">16°</output>
-                    </div>
-                    <figcaption>Illustration, not simulation data. Heat flows from the hot side to the cold side, and the boundary between two grains resists it, so the temperature drops there. Move the slider to tilt the grains.</figcaption>
-                </figure>
             </div>
         </section>
 
         <section class="section section--tint" id="now">
             <div class="container">
                 <!-- DRAFT COPY: this section was written from a short brief. Review the wording before publishing. -->
-                <div class="section__head">
-                    <h2>What we are doing now</h2>
-                    <p>Our current work is on materials with grain boundaries, the interfaces where two crystals of the same material meet. We want to know how these boundaries change the way heat moves through a material.</p>
+                <div class="now__top">
+                    <div class="section__head">
+                        <h2>What we are doing now</h2>
+                        <p>Our current work is on materials with grain boundaries, the interfaces where two crystals of the same material meet. We want to know how these boundaries change the way heat moves through a material.</p>
+                    </div>
+                    <figure class="gb js-only">
+                        <canvas id="gb-canvas" role="img" aria-label="Animated drawing of two crystal grains meeting at a grain boundary. Atoms are coloured from hot on the left to cold on the right, and the temperature drops at the boundary."></canvas>
+                        <div class="gb__controls">
+                            <label for="gb-angle">Tilt between the two grains</label>
+                            <input type="range" id="gb-angle" min="0" max="30" step="1" value="16">
+                            <output id="gb-angle-value" for="gb-angle">16°</output>
+                        </div>
+                        <figcaption>Illustration, not simulation data. Heat flows from the hot side to the cold side, and the boundary between two grains resists it, so the temperature drops there. Move the slider to tilt the grains.</figcaption>
+                    </figure>
                 </div>
                 <ol class="pipeline">
                     <li>
@@ -348,7 +355,7 @@
 
     <script src="js/site.js?v=4da8f515f2" onerror="document.documentElement.classList.add('js-failed')"></script>
 
-    <script src="js/videos.js?v=6b05585224" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/boundary.js?v=74586a93aa" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/molview.js?v=51a50b63c9" onerror="document.documentElement.classList.add('js-failed')"></script>
 </body>

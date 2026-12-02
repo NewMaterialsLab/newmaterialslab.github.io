@@ -2,6 +2,7 @@
    playlists inside articles (figure.vidbox[data-list]) and "watch" links that open the video in a dialog (a.watch[data-video]). */
 (function () {
     var VIDEOS = {
+        'lab': { title: 'An introduction to New Materials Lab', length: '1:46' },
         'phonons': { title: 'What carries heat in a crystal', length: '2:19' },
         'pipeline': { title: 'How a neural-network potential is made', length: '2:31' },
         'forces': { title: 'What a force is, and how the model learns it', length: '2:17' },
@@ -105,6 +106,10 @@
         });
     });
 
-    function refit() { all().forEach(function (v) { fit(v); }); }
+    var hero = document.querySelector('video.hero__bg');
+    function heroPoster() { if (hero) { hero.setAttribute('poster', upright.matches ? 'videos/hero-v.jpg' : 'videos/hero-h.jpg'); } }
+    heroPoster();
+
+    function refit() { heroPoster(); all().forEach(function (v) { fit(v); }); }
     if (upright.addEventListener) { upright.addEventListener('change', refit); } else if (upright.addListener) { upright.addListener(refit); }
 })();
