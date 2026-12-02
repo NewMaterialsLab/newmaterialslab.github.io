@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=91add325e3">
+    <link rel="stylesheet" href="css/main.css?v=08719e2ed1">
     <script>
         document.documentElement.classList.add('js');
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -64,7 +64,7 @@
                     <p>Heat in a crystal travels as phonons, waves of atomic vibration, and phonons collide. How the springs between atoms set how fast they go and how far, and how the forces are turned into a thermal conductivity with hiPhive and ShengBTE.</p>
                 </div>
                 <div class="clip__frame">
-                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/phonons-h.mp4" poster="videos/phonons-h.jpg" data-h="videos/phonons-h.mp4" data-v="videos/phonons-v.mp4" aria-label="Video: What carries heat in a crystal"></video>
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/phonons-h.mp4" poster="videos/phonons-h.jpg" data-key="phonons" aria-label="Video: What carries heat in a crystal"></video>
                 </div>
             </article>
             <article class="clip" id="pipeline">
@@ -74,7 +74,7 @@
                     <p>From quantum mechanics to a fast model: a library of DFT examples, numbers that describe what each atom sees, a small network per element, training with Adam and then L-BFGS, and an exam on crystals the model has never seen.</p>
                 </div>
                 <div class="clip__frame">
-                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/pipeline-h.mp4" poster="videos/pipeline-h.jpg" data-h="videos/pipeline-h.mp4" data-v="videos/pipeline-v.mp4" aria-label="Video: How a neural-network potential is made"></video>
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/pipeline-h.mp4" poster="videos/pipeline-h.jpg" data-key="pipeline" aria-label="Video: How a neural-network potential is made"></video>
                 </div>
             </article>
             <article class="clip" id="forces">
@@ -84,7 +84,7 @@
                     <p>A force is the downhill slope of the energy. Why forces carry more information than the energy, how symmetry comes for free, why training needs the slope of a slope, and why stress teaches the model about the shape of the cell.</p>
                 </div>
                 <div class="clip__frame">
-                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/forces-h.mp4" poster="videos/forces-h.jpg" data-h="videos/forces-h.mp4" data-v="videos/forces-v.mp4" aria-label="Video: What a force is, and how the model learns it"></video>
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/forces-h.mp4" poster="videos/forces-h.jpg" data-key="forces" aria-label="Video: What a force is, and how the model learns it"></video>
                 </div>
             </article>
             <article class="clip" id="green-kubo">
@@ -94,7 +94,7 @@
                     <p>In equilibrium nothing flows on average, but the heat current fluctuates. Its memory, added up, gives the conductivity. Why the result is noisy, how several runs help, and the non-equilibrium routes, NEMD and HNEMD.</p>
                 </div>
                 <div class="clip__frame">
-                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/green-kubo-h.mp4" poster="videos/green-kubo-h.jpg" data-h="videos/green-kubo-h.mp4" data-v="videos/green-kubo-v.mp4" aria-label="Video: How heat conduction is read from noise"></video>
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/green-kubo-h.mp4" poster="videos/green-kubo-h.jpg" data-key="green-kubo" aria-label="Video: How heat conduction is read from noise"></video>
                 </div>
             </article>
             <article class="clip" id="tetrahedrite">
@@ -104,7 +104,7 @@
                     <p>In tetrahedrite, Cu<sub>12</sub>Sb<sub>4</sub>S<sub>13</sub>, a copper atom in a flat triangle of sulfur does not stay in the plane. Why that breaks the usual phonon picture, and why we simulate the motion itself. Work in progress.</p>
                 </div>
                 <div class="clip__frame">
-                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/tetrahedrite-h.mp4" poster="videos/tetrahedrite-h.jpg" data-h="videos/tetrahedrite-h.mp4" data-v="videos/tetrahedrite-v.mp4" aria-label="Video: When a crystal does not sit still"></video>
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/tetrahedrite-h.mp4" poster="videos/tetrahedrite-h.jpg" data-key="tetrahedrite" aria-label="Video: When a crystal does not sit still"></video>
                 </div>
             </article>
             <p class="clips__note muted">The narration is a synthetic voice. Drawings marked “schematic” are illustrations; the moving atoms come from molecular dynamics runs. On a phone held upright the videos play in vertical format.</p>
@@ -128,6 +128,7 @@
     </footer>
 
     <script src="js/site.js?v=4da8f515f2" onerror="document.documentElement.classList.add('js-failed')"></script>
-    <script src="js/videos.js?v=fa20826d03" onerror="document.documentElement.classList.add('js-failed')"></script>
+
+    <script src="js/videos.js?v=6b05585224" onerror="document.documentElement.classList.add('js-failed')"></script>
 </body>
 </html>

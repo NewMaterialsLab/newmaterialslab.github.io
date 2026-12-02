@@ -687,3 +687,31 @@ canvas.molview--tall { height: 360px; }
 .clip video.is-vertical { aspect-ratio: 9 / 16; width: min(100%, calc(82vh * 9 / 16)); }
 .clips__note { max-width: 68ch; padding-top: 24px; border-top: 1px solid var(--line); font-size: 0.95rem; }
 @media (max-width: 860px) { .clip { grid-template-columns: 1fr; gap: 18px; } }
+
+/* Explainer videos inside articles: playlists, watch links and the video dialog */
+.vidbox { grid-column: 1 / -1; width: 100%; max-width: 980px; margin: 0; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.vidbox video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0B0816; border-radius: var(--radius); }
+.vidbox video.is-vertical { aspect-ratio: 9 / 16; width: min(100%, calc(82vh * 9 / 16)); margin: 0 auto; }
+.vidbox__tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.vidbox__tabs button { display: inline-flex; align-items: baseline; gap: 8px; min-height: 40px; padding: 7px 14px; font: inherit; font-size: 0.92rem; font-weight: 600; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; text-align: left; }
+.vidbox__tabs button small { font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.vidbox__tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.vidbox__tabs button[aria-pressed="true"] small { color: inherit; opacity: 0.75; }
+.watches { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; }
+.watch { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 12px 4px 6px; font-size: 0.88rem; font-weight: 600; line-height: 1.25; color: var(--ink); text-decoration: none; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; }
+.watch:hover { border-color: var(--accent); color: var(--ink); }
+.watch svg { width: 22px; height: 22px; padding: 5px; border-radius: 50%; background: var(--accent); fill: var(--bg); flex: none; }
+.watch span { font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pipeline li:last-child .watch { background: transparent; color: var(--panel-ink); border-color: var(--panel-line); }
+.pipeline li:last-child .watch span { color: var(--panel-muted); }
+.vidmodal { width: min(96vw, 1200px); max-width: 96vw; max-height: 96vh; padding: 0; background: #0B0816; color: #EFEBF9; border: 0; border-radius: var(--radius); overflow: hidden; }
+.vidmodal::backdrop { background: rgba(10, 7, 22, 0.82); }
+.vidmodal form { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 16px; }
+.vidmodal__title { margin: 0; font-size: 0.95rem; font-weight: 600; }
+.vidmodal .icon-button { color: #EFEBF9; border-color: #3A3160; }
+.vidmodal video { display: block; width: 100%; height: auto; max-height: calc(96vh - 60px); background: #000; }
+.vidmodal video.is-vertical { width: auto; max-width: 100%; margin: 0 auto; }
+@media (max-width: 700px) and (orientation: portrait) {
+    .vidmodal { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; border-radius: 0; }
+    .vidmodal video.is-vertical { height: calc(100dvh - 60px); max-height: none; }
+}

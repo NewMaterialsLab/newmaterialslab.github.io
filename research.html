@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=91add325e3">
+    <link rel="stylesheet" href="css/main.css?v=08719e2ed1">
     <script>
         document.documentElement.classList.add('js');
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -74,6 +74,10 @@
                     <div><dt>Property</dt><dd>Thermal conductivity</dd></div>
                     <div><dt>We build</dt><dd>New structures, interatomic potentials and a simulation pipeline</dd></div>
                 </dl>
+                <figure class="vidbox" data-list="pipeline forces phonons green-kubo">
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/pipeline-h.mp4" poster="videos/pipeline-h.jpg" data-key="pipeline" aria-label="Video: How a neural-network potential is made"></video>
+                    <figcaption class="fig__caption">How the methods behind this work operate, in four explainers of about two minutes each. <a href="videos.html">All videos</a></figcaption>
+                </figure>
             </article>
             <article class="article" id="xps">
                 <div class="article__text">
@@ -115,6 +119,10 @@
                 <figure class="fig">
                     <a class="zoom zoom--cover" href="images/cm_cover_large.jpg" aria-label="Enlarge: Cover of Chemistry of Materials, March 22, 2022, showing a periodic table with the chalcopyrite elements highlighted"><img src="images/cm_cover_small.jpg" alt="Cover of Chemistry of Materials, March 22, 2022, showing a periodic table with the chalcopyrite elements highlighted" width="720" height="957" loading="lazy"></a>
                     <figcaption class="fig__caption">Our work on chalcopyrites on the cover of Chemistry of Materials, March 2022. <a href="images/cm_cover.jpeg">Full-resolution cover</a> (5.5 MB).</figcaption>
+                </figure>
+                <figure class="vidbox" data-list="tetrahedrite phonons">
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/tetrahedrite-h.mp4" poster="videos/tetrahedrite-h.jpg" data-key="tetrahedrite" aria-label="Video: When a crystal does not sit still"></video>
+                    <figcaption class="fig__caption">A thermoelectric we are starting to study, and what carries heat in a crystal. <a href="videos.html">All videos</a></figcaption>
                 </figure>
             </article>
             <article class="article">
@@ -203,6 +211,8 @@
     </footer>
 
     <script src="js/site.js?v=4da8f515f2" onerror="document.documentElement.classList.add('js-failed')"></script>
+
+    <script src="js/videos.js?v=6b05585224" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/molview.js?v=51a50b63c9" onerror="document.documentElement.classList.add('js-failed')"></script>
 </body>
 </html>
