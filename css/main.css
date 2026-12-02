@@ -675,3 +675,15 @@ canvas.molview:focus-visible { outline: 3px solid var(--accent); outline-offset:
 .stage-3d { align-self: start; }
 canvas.molview--tall { height: 360px; }
 @media (max-width: 600px) { canvas.molview--tall { height: 300px; } }
+
+/* Videos page */
+.clips { padding-top: clamp(16px, 3vw, 32px); padding-bottom: clamp(56px, 8vw, 96px); }
+.clip { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(36px, 5vw, 64px) 0; border-top: 1px solid var(--line); }
+.clip:first-of-type { border-top: 0; }
+.clip__text { display: flex; flex-direction: column; gap: 12px; }
+.clip__text p { color: var(--muted); max-width: 52ch; }
+.clip__frame { display: flex; justify-content: center; }
+.clip video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0B0816; border-radius: var(--radius); }
+.clip video.is-vertical { aspect-ratio: 9 / 16; width: min(100%, calc(82vh * 9 / 16)); }
+.clips__note { max-width: 68ch; padding-top: 24px; border-top: 1px solid var(--line); font-size: 0.95rem; }
+@media (max-width: 860px) { .clip { grid-template-columns: 1fr; gap: 18px; } }
