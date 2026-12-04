@@ -187,3 +187,52 @@
         dialog.scrollLeft = 0;
     });
 })();
+
+/* Page bar: under the black top bar, a frosted strip with the page's name and, on a long page, its parts.
+   The part on screen is marked as the reader scrolls. */
+(function () {
+    var hero = document.querySelector('.page-hero');
+    var h1 = hero && hero.querySelector('h1');
+    if (!h1) { return; }
+    var heads = Array.prototype.filter.call(document.querySelectorAll('main h2'), function (h) {
+        return !h.closest('.page-hero') && h.textContent.trim();
+    });
+    var bar = document.createElement('nav'), inner = document.createElement('div'), title = document.createElement('a');
+    bar.className = 'subnav';
+    bar.setAttribute('aria-label', 'On this page');
+    inner.className = 'container subnav__inner';
+    title.className = 'subnav__title';
+    title.href = '#main';
+    title.textContent = h1.textContent.trim();
+    inner.appendChild(title);
+    var links = [];
+    if (heads.length >= 3 && !document.querySelector('.filters')) {
+        var list = document.createElement('ol');
+        heads.forEach(function (h, i) {
+            var host = h.closest('article[id], section[id]');
+            if (!host || host.querySelector('h2') !== h) { if (!h.id) { h.id = 'part-' + (i + 1); } host = h; }
+            var li = document.createElement('li'), a = document.createElement('a');
+            a.href = '#' + host.id;
+            if (h.dataset.nav) { a.textContent = h.dataset.nav; } else { a.innerHTML = h.innerHTML; }
+            a.title = h.textContent.trim();
+            li.appendChild(a); list.appendChild(li);
+            links.push({ a: a, el: host });
+        });
+        inner.appendChild(list);
+    }
+    bar.appendChild(inner);
+    var header = document.querySelector('.site-header');
+    header.parentNode.insertBefore(bar, header.nextSibling);
+    if (!links.length || !('IntersectionObserver' in window)) { return; }
+    var seen = new Map();
+    var mark = function () {
+        var best = null;
+        links.forEach(function (l) { var r = seen.get(l.el); if (r && (!best || r.top < best.top)) { best = { top: r.top, l: l }; } });
+        links.forEach(function (l) { if (best && l === best.l) { l.a.setAttribute('aria-current', 'true'); } else { l.a.removeAttribute('aria-current'); } });
+    };
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { seen.set(e.target, e.boundingClientRect); } else { seen.delete(e.target); } });
+        mark();
+    }, { rootMargin: '-110px 0px -55% 0px' });
+    links.forEach(function (l) { io.observe(l.el); });
+})();

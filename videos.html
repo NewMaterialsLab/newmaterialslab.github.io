@@ -8,8 +8,8 @@
     <link rel="icon" type="image/png" href="images/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=821d10cddb">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css?v=073b854487">
     <script>
         document.documentElement.classList.add('js');
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -60,7 +60,7 @@
             <article class="clip" id="lab">
                 <div class="clip__text">
                     <ul class="tags"><li class="tag">Introduction</li><li class="tag">1 min 46 s</li></ul>
-                    <h2>An introduction to New Materials Lab</h2>
+                    <h2 data-nav="Introduction">An introduction to New Materials Lab</h2>
                     <p>What we do and how: computer simulations from quantum mechanics to heat, our current work on grain boundaries and thermal conductivity, and our other lines of research.</p>
                 </div>
                 <div class="clip__frame">
@@ -70,7 +70,7 @@
             <article class="clip" id="phonons">
                 <div class="clip__text">
                     <ul class="tags"><li class="tag">1 of 5</li><li class="tag">2 min 19 s</li></ul>
-                    <h2>What carries heat in a crystal</h2>
+                    <h2 data-nav="Heat in a crystal">What carries heat in a crystal</h2>
                     <p>Heat in a crystal travels as phonons, waves of atomic vibration, and phonons collide. How the springs between atoms set how fast they go and how far, and how the forces are turned into a thermal conductivity with hiPhive and ShengBTE.</p>
                 </div>
                 <div class="clip__frame">
@@ -80,7 +80,7 @@
             <article class="clip" id="pipeline">
                 <div class="clip__text">
                     <ul class="tags"><li class="tag">2 of 5</li><li class="tag">2 min 31 s</li></ul>
-                    <h2>How a neural-network potential is made</h2>
+                    <h2 data-nav="Potentials">How a neural-network potential is made</h2>
                     <p>From quantum mechanics to a fast model: a library of DFT examples, numbers that describe what each atom sees, a small network per element, training with Adam and then L-BFGS, and an exam on crystals the model has never seen.</p>
                 </div>
                 <div class="clip__frame">
@@ -90,7 +90,7 @@
             <article class="clip" id="forces">
                 <div class="clip__text">
                     <ul class="tags"><li class="tag">3 of 5</li><li class="tag">2 min 17 s</li></ul>
-                    <h2>What a force is, and how the model learns it</h2>
+                    <h2 data-nav="Forces">What a force is, and how the model learns it</h2>
                     <p>A force is the downhill slope of the energy. Why forces carry more information than the energy, how symmetry comes for free, why training needs the slope of a slope, and why stress teaches the model about the shape of the cell.</p>
                 </div>
                 <div class="clip__frame">
@@ -100,7 +100,7 @@
             <article class="clip" id="green-kubo">
                 <div class="clip__text">
                     <ul class="tags"><li class="tag">4 of 5</li><li class="tag">2 min 32 s</li></ul>
-                    <h2>How heat conduction is read from noise</h2>
+                    <h2 data-nav="Green-Kubo">How heat conduction is read from noise</h2>
                     <p>In equilibrium nothing flows on average, but the heat current fluctuates. Its memory, added up, gives the conductivity. Why the result is noisy, how several runs help, and the non-equilibrium routes, NEMD and HNEMD.</p>
                 </div>
                 <div class="clip__frame">
@@ -110,7 +110,7 @@
             <article class="clip" id="tetrahedrite">
                 <div class="clip__text">
                     <ul class="tags"><li class="tag">5 of 5</li><li class="tag">1 min 59 s</li></ul>
-                    <h2>When a crystal does not sit still</h2>
+                    <h2 data-nav="Moving crystals">When a crystal does not sit still</h2>
                     <p>In tetrahedrite, Cu<sub>12</sub>Sb<sub>4</sub>S<sub>13</sub>, a copper atom in a flat triangle of sulfur does not stay in the plane. Why that breaks the usual phonon picture, and why we simulate the motion itself. Work in progress.</p>
                 </div>
                 <div class="clip__frame">
@@ -137,7 +137,7 @@
         </div>
     </footer>
 
-    <script src="js/site.js?v=4da8f515f2" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=4545dcf0ae" onerror="document.documentElement.classList.add('js-failed')"></script>
 
     <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
 </body>

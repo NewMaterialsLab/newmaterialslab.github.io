@@ -8,8 +8,8 @@
     <link rel="icon" type="image/png" href="images/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=821d10cddb">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css?v=073b854487">
     <script>
         document.documentElement.classList.add('js');
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -59,7 +59,7 @@
             <article class="card" id="xps-methods">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">XPS</li><li class="tag">New</li></ul>
-                    <h2>How far can a computed XPS peak be trusted?</h2>
+                    <h2 data-nav="XPS accuracy">How far can a computed XPS peak be trusted?</h2>
                     <p>We compare the separation between the O 1s and C 1s peaks of the same molecule, measured in the same experiment. This removes the experimental charge-referencing error, so what remains is the method's own uncertainty. It falls from 1.7 eV to 0.23 eV with the best approach.</p>
                 </div>
                 <figure class="fig" id="fig-xps-methods">
@@ -82,7 +82,7 @@
             <article class="card" id="xps-spectrum">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">XPS</li><li class="tag">New</li></ul>
-                    <h2>Theory untangles a crowded spectrum</h2>
+                    <h2 data-nav="XPS spectrum">Theory untangles a crowded spectrum</h2>
                     <p>Solid citric acid has three kinds of carbon and three kinds of oxygen, so its C 1s and O 1s peaks overlap. We set the spacing between the fitted components with DFT energy differences and their uncertainty, so each component has a clear chemical meaning.</p>
                 </div>
                 <figure class="fig" id="fig-xps-spectrum">
@@ -109,7 +109,7 @@
             <article class="card" id="training">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">Thermoelectrics</li><li class="tag">Machine learning</li></ul>
-                    <h2>A handful of calculations is enough to train the model</h2>
+                    <h2 data-nav="Training">A handful of calculations is enough to train the model</h2>
                     <p>We predict the lattice thermal conductivity of CoSb<sub>3</sub> with a machine learning model trained on a small number of supercell calculations. The error in the forces drops quickly, and the conductivity settles from about eight supercells.</p>
                     <p class="watches"><a class="watch" href="videos.html#forces" data-video="forces"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"></path></svg>How the model learns forces<span>2:17</span></a></p>
                 </div>
@@ -128,7 +128,7 @@
             <article class="card" id="zt">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">Thermoelectrics</li></ul>
-                    <h2>Where p-type CoSb<sub>3</sub> works best</h2>
+                    <h2 data-nav="zT map">Where p-type CoSb<sub>3</sub> works best</h2>
                     <p>The thermoelectric figure of merit, zT, depends on temperature and on how many charge carriers the material has. The calculated zT of p-type CoSb<sub>3</sub> peaks near 1.0 at high temperature and a carrier concentration around 2 × 10<sup>19</sup> cm<sup>−3</sup>.</p>
                 </div>
                 <figure class="fig fig--dark" id="fig-zt">
@@ -146,7 +146,7 @@
             <article class="card" id="transport">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">Thermoelectrics</li></ul>
-                    <h2>Transport coefficients next to experiment</h2>
+                    <h2 data-nav="Transport">Transport coefficients next to experiment</h2>
                     <p>Resistivity, Seebeck coefficient and power factor of CoSb<sub>3</sub> across six orders of magnitude in carrier concentration, for both p-type and n-type material.</p>
                 </div>
                 <figure class="fig" id="fig-transport">
@@ -173,7 +173,7 @@
             <article class="card" id="tib2">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">Ceramics</li></ul>
-                    <h2>Calculated elastic constants of TiB<sub>2</sub> next to experiment</h2>
+                    <h2 data-nav="Elastic constants">Calculated elastic constants of TiB<sub>2</sub> next to experiment</h2>
                     <p>Our high-throughput framework predicts how elastic constants change with temperature. For TiB<sub>2</sub> the calculated lines can be compared directly with measurements up to about 1500 K.</p>
                 </div>
                 <figure class="fig" id="fig-tib2">
@@ -190,7 +190,7 @@
             <article class="card" id="ceramics">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">Ceramics</li></ul>
-                    <h2>Nine ceramics at the temperature you choose</h2>
+                    <h2 data-nav="Ceramics">Nine ceramics at the temperature you choose</h2>
                     <p>Polycrystalline moduli (Hill average) of the nine ultrahigh-temperature ceramics in our data set. Move the slider to heat them up.</p>
                 </div>
                 <figure class="fig" id="fig-ceramics">
@@ -207,7 +207,7 @@
             <article class="card" id="scattering">
                 <div class="card__head">
                     <ul class="tags"><li class="tag">Thermoelectrics</li><li class="tag">Preliminary</li></ul>
-                    <h2>Which atoms scatter the heat</h2>
+                    <h2 data-nav="Scattering">Which atoms scatter the heat</h2>
                     <p>To understand a lattice thermal conductivity we split the phonon scattering into the contribution of each element in the material.</p>
                     <p class="watches"><a class="watch" href="videos.html#phonons" data-video="phonons"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"></path></svg>What carries heat in a crystal<span>2:19</span></a></p>
                 </div>
@@ -249,7 +249,7 @@
         </div>
     </footer>
 
-    <script src="js/site.js?v=4da8f515f2" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=4545dcf0ae" onerror="document.documentElement.classList.add('js-failed')"></script>
 
     <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/results.js?v=dd9e76f45f" onerror="document.documentElement.classList.add('js-failed')"></script>

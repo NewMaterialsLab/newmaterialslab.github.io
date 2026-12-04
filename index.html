@@ -8,8 +8,8 @@
     <link rel="icon" type="image/png" href="images/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=821d10cddb">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css?v=073b854487">
     <script>
         document.documentElement.classList.add('js');
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -68,7 +68,6 @@
         <section class="section section--tint" id="now">
             <div class="container">
                 <!-- DRAFT COPY: this section was written from a short brief. Review the wording before publishing. -->
-                <div class="now__top">
                     <div class="section__head">
                         <h2>What we are doing now</h2>
                         <p>Our current work is on materials with grain boundaries, the interfaces where two crystals of the same material meet. We want to know how these boundaries change the way heat moves through a material.</p>
@@ -82,7 +81,6 @@
                         </div>
                         <figcaption>Illustration, not simulation data. Heat flows from the hot side to the cold side, and the boundary between two grains resists it, so the temperature drops there. Move the slider to tilt the grains.</figcaption>
                     </figure>
-                </div>
                 <ol class="pipeline">
                     <li>
                         <svg viewBox="0 0 64 64" width="64" height="64" fill="currentColor" aria-hidden="true">
@@ -124,14 +122,14 @@
                         <p class="watches"><a class="watch" href="videos.html#phonons" data-video="phonons"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"></path></svg>What carries heat in a crystal<span>2:19</span></a><a class="watch" href="videos.html#green-kubo" data-video="green-kubo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"></path></svg>Heat from noise: Green-Kubo<span>2:32</span></a></p>
                     </li>
                 </ol>
-                <div class="button-row" style="margin-top: 28px">
-                    <a class="button button--ghost" href="research.html#current">Read more about this work</a>
-                    <a class="button button--ghost" href="downloads.html#potentials">Potentials and scripts</a>
-                </div>
+                <p class="mores">
+                    <a class="more" href="research.html#current">Read more about this work</a>
+                    <a class="more" href="downloads.html#potentials">Potentials and scripts</a>
+                </p>
             </div>
         </section>
 
-        <section class="section" id="results-teaser">
+        <section class="section section--dark" id="results-teaser">
             <div class="container">
                 <div class="section__head">
                     <h2>Results</h2>
@@ -143,14 +141,18 @@
                     <li><strong>Up to 80%</strong><span>Lower computational cost for thermoelastic properties with our high-throughput framework</span></li>
                     <li><strong>10 to 100×</strong><span>Cheaper lattice thermal conductivity when force constants are learned by regression</span></li>
                 </ul>
-                <div class="button-row" style="margin-top: 28px">
+                <div class="button-row button-row--center">
                     <a class="button" href="results.html">Explore the results</a>
                 </div>
             </div>
         </section>
 
         <section class="section section--tint" id="mission">
-            <div class="container split">
+            <div class="container">
+                <div class="section__head">
+                    <h2>About Us</h2>
+                </div>
+                <div class="split">
                 <figure class="fig stage-3d" id="fig-cluster">
                     <div class="molview-box js-only">
                         <canvas class="molview molview--tall" data-structure="cluster" tabindex="0" role="img" aria-label="Rotatable 3D model of a copper sulfide nanocluster: six sulfur atoms form an octahedron, twelve copper atoms bridge its edges, and each copper carries a methylamine ligand. Drag or use the arrow keys to rotate."></canvas>
@@ -161,26 +163,25 @@
                     <figcaption class="fig__caption">A copper sulfide nanocluster capped with methylamine ligands, rebuilt in 3D from our original picture with standard bond lengths.<span class="js-only"> Drag to spin it; double-click to reset.</span></figcaption>
                 </figure>
                 <div>
-                    <div class="section__head">
-                        <h2>About Us</h2>
-                    </div>
                     <dl class="facts">
                         <div><dt>Mission</dt><dd>New Materials Lab is an initiative focused on the understanding, design and optimization of new materials using computer simulations.</dd></div>
                         <div><dt>Approach</dt><dd>The discovery and implementation of new materials and technologies in industry requires the fast and efficient search and prediction of material properties and functionalities. At New Materials Lab, we strive to combine first-principles electronic structure theory and multi-scale methods with the development of robust high-throughput frameworks and data-driven approaches to accelerate materials discovery.</dd></div>
                         <div><dt>Application</dt><dd>We predict and explore the optoelectronic and temperature-dependent properties of materials related to renewable energies and other technologies with a relevant impact in our society, such as thermoelectricity, solar cells, catalysis or aerospace.</dd></div>
                     </dl>
                 </div>
+                </div>
             </div>
         </section>
 
         <section class="section" id="research">
-            <div class="container split">
-                <div class="prose">
+            <div class="container">
+                <div class="section__head">
                     <h2>Research Projects</h2>
+                </div>
+                <div class="split">
+                <div class="prose">
                     <p>New Materials Lab is an initiative created by European Commission funding through Marie-Curie Action: "High throughput computing for accelerated photovoltaic material discovery: from material database to the new generation of photovoltaic materials" (HT-PHOTO-DB: H2020-752608). This project is based on the combination of databases with development of high-throughput frameworks to accelerate the discovery of new and more efficient materials for photovoltaic devices. However, New Materials Lab is also involved in other projects in which computational materials science and data-driven approaches can be applied to accelerate the discovery of new materials.</p>
-                    <div class="button-row">
-                        <a class="button button--ghost" href="research.html">More about our research</a>
-                    </div>
+                    <p><a class="more" href="research.html">More about our research</a></p>
                 </div>
                 <figure class="flow" role="group" aria-label="High-throughput workflow for doped materials, from a primitive cell to averaged properties">
                     <div class="flow__head" aria-hidden="true"><span>Output</span><span></span><span>Input and tasks</span></div>
@@ -207,6 +208,7 @@
                         <li class="flow__row"><div class="flow__main flow__main--wide"><span class="flow__program">DisorderNML</span><div class="flow__nodes"><span class="node node--result">RDF</span><span class="node node--result">DOS</span><span class="node node--result">Band gap</span><span class="node node--result">Polarization</span></div></div></li>
                     </ol>
                 </figure>
+                </div>
             </div>
         </section>
 
@@ -290,7 +292,7 @@
                         </div>
                     </li>
                 </ul>
-                <div class="button-row" style="margin-top: 28px">
+                <div class="button-row button-row--center">
                     <a class="button" href="publications.html">View all publications</a>
                 </div>
             </div>
@@ -353,7 +355,7 @@
         </div>
     </footer>
 
-    <script src="js/site.js?v=4da8f515f2" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=4545dcf0ae" onerror="document.documentElement.classList.add('js-failed')"></script>
 
     <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/boundary.js?v=74586a93aa" onerror="document.documentElement.classList.add('js-failed')"></script>
