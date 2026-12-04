@@ -83,7 +83,9 @@
         var search = document.getElementById('pub-search');
         var status = document.getElementById('pub-status');
         var reset = document.getElementById('pub-reset');
-        var state = { year: 'all', topic: 'all' };
+        /* Filter group -> the data attribute on each entry that holds its values. */
+        var groups = { year: 'year', topic: 'topics', person: 'people' };
+        var state = { year: 'all', topic: 'all', person: 'all' };
 
         /* Each entry gets a "Copy citation" button built from its own text. */
         items.forEach(function (item) {
@@ -103,9 +105,10 @@
             var query = search.value.trim().toLowerCase();
             var shown = 0;
             items.forEach(function (item) {
-                var match = (state.year === 'all' || item.dataset.year === state.year) &&
-                    (state.topic === 'all' || item.dataset.topics.split(' ').indexOf(state.topic) !== -1) &&
-                    (query === '' || item.dataset.text.indexOf(query) !== -1);
+                var match = Object.keys(groups).every(function (group) {
+                    return state[group] === 'all' ||
+                        (item.dataset[groups[group]] || '').split(' ').indexOf(state[group]) !== -1;
+                }) && (query === '' || item.dataset.text.indexOf(query) !== -1);
                 item.hidden = !match;
                 if (match) { shown += 1; }
             });
@@ -134,8 +137,7 @@
         search.addEventListener('input', apply);
         reset.addEventListener('click', function () {
             search.value = '';
-            press('year', 'all');
-            press('topic', 'all');
+            Object.keys(groups).forEach(function (group) { press(group, 'all'); });
             apply();
         });
         apply();
