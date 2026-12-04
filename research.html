@@ -8,8 +8,8 @@
     <link rel="icon" type="image/png" href="images/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=821d10cddb">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css?v=52ecfad8e8">
     <script>
         document.documentElement.classList.add('js');
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -60,7 +60,7 @@
                 <!-- DRAFT COPY: this article was written from a short brief. Review the wording before publishing. -->
                 <div class="article__text">
                     <ul class="tags"><li class="tag">Current work</li></ul>
-                    <h2>Grain boundaries and thermal conductivity</h2>
+                    <h2 data-nav="Grain boundaries">Grain boundaries and thermal conductivity</h2>
                     <p>Most real materials are made of many small crystals, called grains. Where two grains meet there is a grain boundary, and it changes how heat travels through the material.</p>
                     <p>This is our current focus. We build new atomic structures of grain boundaries, develop the interatomic potentials needed to simulate them, and connect established simulation programs into one pipeline. The property we are specialised in right now is thermal conductivity.</p>
                     <p>The pipeline is meant to outlast this project, so that future research on these materials is easier to carry out.</p>
@@ -82,7 +82,7 @@
             <article class="article" id="xps">
                 <div class="article__text">
                     <ul class="tags"><li class="tag">XPS</li><li class="tag">New</li></ul>
-                    <h2>Reliable predictions for X‑ray photoelectron spectra</h2>
+                    <h2 data-nav="XPS">Reliable predictions for X‑ray photoelectron spectra</h2>
                     <p>X-ray photoelectron spectroscopy (XPS) measures the energy needed to remove a core electron from an atom. That energy tells which elements are present and in what chemical state, which makes XPS one of the most used techniques in materials characterization.</p>
                     <p>Calculations can help to assign the peaks of a spectrum, but only if we know how accurate they are. Comparing them with experiment is harder than it looks: spectra of insulating samples have to be charge-referenced, and that correction can shift every peak.</p>
                     <p>We compare the separation between the O 1s and C 1s peaks of the same molecule, measured in the same experiment. The charge-referencing error cancels, and the comparison separates each method's systematic shift from its real uncertainty. With the best approach, a predicted peak separation is accurate to 0.23 eV. We then used these uncertainties to fit the C 1s and O 1s spectra of solid citric acid, so that each component has a clear chemical meaning.</p>
@@ -113,7 +113,7 @@
             </article>
             <article class="article">
                 <div class="article__text">
-                    <h2>Thermoelectrics</h2>
+                    <h2 data-nav="Thermoelectrics">Thermoelectrics</h2>
                     <p>In our society, more than 66% of generated energy is wasted, most of it as heat. Thermoelectric, TE, devices stand as the most promising technology to recover part of this wasted heat. Traditionally, TE material efficiency is measured by the figure of merit, zT. Reducing lattice thermal conductivity, kl, is probably the most straightforward approach to enhance zT. While most of these models are designed to predict directly one of the quantities that are related to zT, the biggest challenge is to establish connections between real space (atomic structure, chemical composition and microstructure) and reciprocal space properties (transport properties and zT). Our goal is to connect the variables that can be controlled during the design, synthesis and processing of a TE material with their final transport properties and efficiency.</p>
                 </div>
                 <figure class="fig">
@@ -127,7 +127,7 @@
             </article>
             <article class="article">
                 <div class="article__text">
-                    <h2>Photosensitizing ferroelectric materials</h2>
+                    <h2 data-nav="Ferroelectrics">Photosensitizing ferroelectric materials</h2>
                     <p>Solar energy is the most abundant source of clean and renewable energy with photovoltaics, PV, being the most promising technology in the coming decades. However, to make this technology competitive, significant improvements must be made in the efficiency of the solar cells and manufacturing costs must be reduced. PV device performance depends on three main features: i) efficient light absorption, ii) effective charge separation and iii) fast transport and charge extraction. Conventional solar cells based on p − n junctions and other new solar cell generations are good light harvesters, but they are limited by the Shockley-Queisser limit, because carriers are separated by the internal electric field at the p − n junction. This is not the case for ferroelectric materials, which present a spontaneous electric polarization, providing an alternative way to separate excited carriers. Ferroelectric materials have emerged as a promising alternative to conventional photovoltaic materials in order to increase solar cell efficiency. Among them, oxide perovskites present the strongest spontaneous electric polarization and a wide range of thermal, chemical and mechanical stability. However, their band gap needs to be reduced in order for them to be considered efficient sun-light harvesters.</p>
                 </div>
                 <div class="stack">
@@ -210,7 +210,7 @@
         </div>
     </footer>
 
-    <script src="js/site.js?v=a9eb10c662" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=f6d25a3144" onerror="document.documentElement.classList.add('js-failed')"></script>
 
     <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/molview.js?v=51a50b63c9" onerror="document.documentElement.classList.add('js-failed')"></script>
