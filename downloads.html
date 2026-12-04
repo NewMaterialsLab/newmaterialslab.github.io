@@ -3,15 +3,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
     <title>Downloads | New Materials Lab</title>
     <meta name="description" content="Download data sets, manuscripts, potentials and scripts from New Materials Lab.">
     <link rel="icon" type="image/png" href="images/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=52ecfad8e8">
+    <link rel="stylesheet" href="css/main.css?v=eb7c2a4bf0">
     <script>
-        document.documentElement.classList.add('js');
+        document.documentElement.classList.add('js'); if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('motion'); }
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
     </script>
 </head>
@@ -217,22 +218,31 @@
     </main>
 
     <footer class="site-footer">
-        <div class="container site-footer__inner">
-            <ul class="funders" aria-label="Funded by">
-                <li><img src="images/logos/europe.png" alt="European Commission" height="50"></li>
-                <li><img src="images/logos/mineco.png" alt="Gobierno de España" height="50"></li>
-                <li><img src="images/logos/junta.png" alt="Junta de Andalucía" height="50"></li>
-            </ul>
-            <ul class="social" aria-label="New Materials Lab elsewhere">
-                <li><a href="https://www.facebook.com/New-Materials-Lab-204894653644394/">Facebook</a></li>
-                <li><a href="https://twitter.com/NewMaterialsLab">Twitter</a></li>
-                <li><a href="https://github.com/NewMaterialsLab">GitHub</a></li>
-            </ul>
-            <p class="site-footer__copy">© New Materials Lab 2020. All Rights Reserved</p>
+        <div class="container">
+            <div class="site-footer__top">
+                <div class="site-footer__brand">
+                    <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="28" height="28">New Materials Lab</a>
+                    <p>New Materials Lab is an initiative focused on the understanding, design and optimization of new materials using computer simulations.</p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Footer">
+                    <div><h2>Explore</h2><ul><li><a href="research.html">Research</a></li><li><a href="results.html">Results</a></li><li><a href="index.html#now">Current work</a></li><li><a href="index.html#people">Team</a></li></ul></div>
+                    <div><h2>Resources</h2><ul><li><a href="publications.html">Publications</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="videos.html">Explainer films</a></li></ul></div>
+                    <div><h2>Follow</h2><ul><li><a href="https://github.com/NewMaterialsLab">GitHub</a></li><li><a href="https://twitter.com/NewMaterialsLab">Twitter</a></li><li><a href="https://www.facebook.com/New-Materials-Lab-204894653644394/">Facebook</a></li></ul></div>
+                </nav>
+            </div>
+            <div class="site-footer__funding">
+                <p>Funded by</p>
+                <ul class="funders" aria-label="Funded by">
+                    <li><img src="images/logos/europe.png" alt="European Commission" width="72" height="50" loading="lazy"></li>
+                    <li><img src="images/logos/mineco.png" alt="Gobierno de España" width="104" height="50" loading="lazy"></li>
+                    <li><img src="images/logos/junta.png" alt="Junta de Andalucía" width="63" height="50" loading="lazy"></li>
+                </ul>
+            </div>
+            <p class="site-footer__copy">© 2020–2026 New Materials Lab, University of Seville. All Rights Reserved</p>
         </div>
     </footer>
 
-    <script src="js/site.js?v=f6d25a3144" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=ad8f202e0d" onerror="document.documentElement.classList.add('js-failed')"></script>
 
     <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/uhtc.js?v=64123aee1c" onerror="document.documentElement.classList.add('js-failed')"></script>

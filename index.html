@@ -3,15 +3,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
     <title>New Materials Lab</title>
     <meta name="description" content="Computational materials science at the University of Seville: grain boundaries, thermal conductivity, thermoelectrics and high-throughput materials discovery.">
     <link rel="icon" type="image/png" href="images/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=52ecfad8e8">
+    <link rel="stylesheet" href="css/main.css?v=eb7c2a4bf0">
     <script>
-        document.documentElement.classList.add('js');
+        document.documentElement.classList.add('js'); if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('motion'); }
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
     </script>
 </head>
@@ -53,23 +54,37 @@
             </video>
             <div class="container hero__grid">
                 <div class="hero__text">
+                    <p class="eyebrow">New Materials Lab</p>
                     <h1>Computational Materials Science</h1>
                     <p class="hero__place">At the University of Seville</p>
                     <p class="hero__lead">We design and optimize new materials with computer simulations. Right now we study how heat crosses the boundaries between crystal grains.</p>
                     <div class="button-row">
                         <a class="button" href="#now">See current work</a>
-                        <a class="button button--ghost" href="downloads.html">Browse downloads</a>
+                        <a class="more" href="downloads.html">Browse downloads</a>
                     </div>
                     <p class="watches"><a class="watch" href="videos.html#lab" data-video="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"></path></svg>Watch the introduction, with sound<span>1:46</span></a></p>
                 </div>
+            </div>
+            <div class="container hero__meta">
+                <dl class="hero__stats">
+                    <div><dt>Publications</dt><dd><a href="publications.html">57</a></dd></div>
+                    <div><dt>Interactive results</dt><dd><a href="results.html">8</a></dd></div>
+                    <div><dt>Explainer films</dt><dd><a href="videos.html">6</a></dd></div>
+                    <div><dt>Researchers</dt><dd><a href="#people">9</a></dd></div>
+                </dl>
+                <button type="button" class="hero__pause js-only" id="hero-pause" aria-pressed="false">
+                    <svg class="hero__pause-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 3h2v10H5zM9 3h2v10H9z"></path></svg>
+                    <svg class="hero__play-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 3v10l8-5z"></path></svg>
+                    <span>Pause background video</span>
+                </button>
             </div>
         </section>
 
         <section class="section section--tint" id="now">
             <div class="container">
                 <!-- DRAFT COPY: this section was written from a short brief. Review the wording before publishing. -->
-                    <div class="section__head">
-                        <h2>What we are doing now</h2>
+                    <div class="section__head section__head--split">
+                        <div><p class="eyebrow"><span>01</span>Current work</p><h2>What we are doing now</h2></div>
                         <p>Our current work is on materials with grain boundaries, the interfaces where two crystals of the same material meet. We want to know how these boundaries change the way heat moves through a material.</p>
                     </div>
                     <figure class="gb js-only">
@@ -131,8 +146,8 @@
 
         <section class="section section--dark" id="results-teaser">
             <div class="container">
-                <div class="section__head">
-                    <h2>Results</h2>
+                <div class="section__head section__head--split">
+                    <div><p class="eyebrow"><span>02</span>In numbers</p><h2>Results</h2></div>
                     <p>A few numbers from our calculations. The results page lets you explore the figures behind them.</p>
                 </div>
                 <ul class="keyfigs">
@@ -141,7 +156,7 @@
                     <li><strong>Up to 80%</strong><span>Lower computational cost for thermoelastic properties with our high-throughput framework</span></li>
                     <li><strong>10 to 100×</strong><span>Cheaper lattice thermal conductivity when force constants are learned by regression</span></li>
                 </ul>
-                <div class="button-row button-row--center">
+                <div class="button-row">
                     <a class="button" href="results.html">Explore the results</a>
                 </div>
             </div>
@@ -149,8 +164,8 @@
 
         <section class="section section--tint" id="mission">
             <div class="container">
-                <div class="section__head">
-                    <h2>About Us</h2>
+                <div class="section__head section__head--split">
+                    <div><p class="eyebrow"><span>03</span>Who we are</p><h2>About Us</h2></div>
                 </div>
                 <div class="split">
                 <figure class="fig stage-3d" id="fig-cluster">
@@ -175,8 +190,8 @@
 
         <section class="section" id="research">
             <div class="container">
-                <div class="section__head">
-                    <h2>Research Projects</h2>
+                <div class="section__head section__head--split">
+                    <div><p class="eyebrow"><span>04</span>Projects</p><h2>Research Projects</h2></div>
                 </div>
                 <div class="split">
                 <div class="prose">
@@ -214,8 +229,8 @@
 
         <section class="section section--tint" id="publications">
             <div class="container">
-                <div class="section__head">
-                    <h2>Publications</h2>
+                <div class="section__head section__head--split">
+                    <div><p class="eyebrow"><span>05</span>Selected work</p><h2>Publications</h2></div>
                     <p>Our most relevant works, with the files you can download. The full list has all 57 publications with their abstracts.</p>
                 </div>
                 <ul class="works">
@@ -300,8 +315,8 @@
 
         <section class="section" id="people">
             <div class="container">
-                <div class="section__head">
-                    <h2>Our Team</h2>
+                <div class="section__head section__head--split">
+                    <div><p class="eyebrow"><span>06</span>People</p><h2>Our Team</h2></div>
                 </div>
                 <ul class="team">
                     <li class="person">
@@ -364,22 +379,31 @@
     </main>
 
     <footer class="site-footer">
-        <div class="container site-footer__inner">
-            <ul class="funders" aria-label="Funded by">
-                <li><img src="images/logos/europe.png" alt="European Commission" height="50"></li>
-                <li><img src="images/logos/mineco.png" alt="Gobierno de España" height="50"></li>
-                <li><img src="images/logos/junta.png" alt="Junta de Andalucía" height="50"></li>
-            </ul>
-            <ul class="social" aria-label="New Materials Lab elsewhere">
-                <li><a href="https://www.facebook.com/New-Materials-Lab-204894653644394/">Facebook</a></li>
-                <li><a href="https://twitter.com/NewMaterialsLab">Twitter</a></li>
-                <li><a href="https://github.com/NewMaterialsLab">GitHub</a></li>
-            </ul>
-            <p class="site-footer__copy">© New Materials Lab 2020. All Rights Reserved</p>
+        <div class="container">
+            <div class="site-footer__top">
+                <div class="site-footer__brand">
+                    <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="28" height="28">New Materials Lab</a>
+                    <p>New Materials Lab is an initiative focused on the understanding, design and optimization of new materials using computer simulations.</p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Footer">
+                    <div><h2>Explore</h2><ul><li><a href="research.html">Research</a></li><li><a href="results.html">Results</a></li><li><a href="index.html#now">Current work</a></li><li><a href="index.html#people">Team</a></li></ul></div>
+                    <div><h2>Resources</h2><ul><li><a href="publications.html">Publications</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="videos.html">Explainer films</a></li></ul></div>
+                    <div><h2>Follow</h2><ul><li><a href="https://github.com/NewMaterialsLab">GitHub</a></li><li><a href="https://twitter.com/NewMaterialsLab">Twitter</a></li><li><a href="https://www.facebook.com/New-Materials-Lab-204894653644394/">Facebook</a></li></ul></div>
+                </nav>
+            </div>
+            <div class="site-footer__funding">
+                <p>Funded by</p>
+                <ul class="funders" aria-label="Funded by">
+                    <li><img src="images/logos/europe.png" alt="European Commission" width="72" height="50" loading="lazy"></li>
+                    <li><img src="images/logos/mineco.png" alt="Gobierno de España" width="104" height="50" loading="lazy"></li>
+                    <li><img src="images/logos/junta.png" alt="Junta de Andalucía" width="63" height="50" loading="lazy"></li>
+                </ul>
+            </div>
+            <p class="site-footer__copy">© 2020–2026 New Materials Lab, University of Seville. All Rights Reserved</p>
         </div>
     </footer>
 
-    <script src="js/site.js?v=f6d25a3144" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=ad8f202e0d" onerror="document.documentElement.classList.add('js-failed')"></script>
 
     <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/boundary.js?v=74586a93aa" onerror="document.documentElement.classList.add('js-failed')"></script>
