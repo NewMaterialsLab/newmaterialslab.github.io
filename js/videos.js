@@ -1,13 +1,18 @@
-/* Explainer videos: vertical files on phones held upright and horizontal files elsewhere, one video playing at a time,
+/* Explainer and paper videos (captions from videos/KEY.vtt): vertical files on phones held upright and horizontal files elsewhere, one video playing at a time,
    playlists inside articles (figure.vidbox[data-list]) and "watch" links that open the video in a dialog (a.watch[data-video]). */
 (function () {
     var VIDEOS = {
-        'lab': { title: 'An introduction to New Materials Lab', length: '1:46' },
-        'phonons': { title: 'What carries heat in a crystal', length: '2:19' },
-        'pipeline': { title: 'How a neural-network potential is made', length: '2:31' },
-        'forces': { title: 'What a force is, and how the model learns it', length: '2:17' },
-        'green-kubo': { title: 'How heat conduction is read from noise', length: '2:32' },
-        'tetrahedrite': { title: 'When a crystal does not sit still', length: '1:59' }
+        'lab': { title: 'An introduction to New Materials Lab', length: '1:09' },
+        'phonons': { title: 'What carries heat in a crystal', length: '1:28' },
+        'pipeline': { title: 'How a neural-network potential is made', length: '1:45' },
+        'forces': { title: 'What a force is, and how the model learns it', length: '1:44' },
+        'green-kubo': { title: 'How heat conduction is read from noise', length: '1:37' },
+        'tetrahedrite': { title: 'When a crystal does not sit still', length: '1:16' },
+        'paper-wgs': { title: 'A pinch of potassium for hydrogen', length: '1:25' },
+        'paper-co2': { title: 'Turning CO₂ into alcohols', length: '1:19' },
+        'paper-qp': { title: 'Hot crystals beyond the harmonic picture', length: '1:40' },
+        'paper-zt': { title: 'Charting the ZT of a whole family', length: '1:20' },
+        'paper-hes': { title: 'A cocktail of metals for thermoelectrics', length: '1:21' }
     };
     var upright = window.matchMedia('(max-width: 700px) and (orientation: portrait)');
 
@@ -18,6 +23,12 @@
         var key = v.getAttribute('data-key');
         if (!key || (!force && v.getAttribute('data-mode') === mode) || (!force && !v.paused && !v.ended)) { return; }
         var src = file(key, mode, '.mp4');
+        var cc = 'videos/' + key + '.vtt', old = v.querySelector('track');
+        if (!old || old.getAttribute('src') !== cc) {
+            var tr = document.createElement('track');
+            tr.kind = 'captions'; tr.srclang = 'en'; tr.label = 'English'; tr.src = cc;
+            if (old) { v.replaceChild(tr, old); } else { v.appendChild(tr); }
+        }
         v.setAttribute('data-mode', mode);
         v.setAttribute('poster', file(key, mode, '.jpg'));
         v.setAttribute('width', mode === 'v' ? '1080' : '1920');

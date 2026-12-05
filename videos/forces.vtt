@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.075
+What is a force on an atom, and how does a
+computer learn it?
+
+2
+00:00:04.725 --> 00:00:09.359
+Every arrangement of atoms has an energy.
+Moving an atom is like walking on a
+
+3
+00:00:09.209 --> 00:00:09.941
+landscape.
+
+4
+00:00:10.591 --> 00:00:15.722
+The force on an atom points downhill,
+towards lower energy. It is minus the slope.
+
+5
+00:00:16.372 --> 00:00:21.041
+In a perfect crystal at rest, every push is
+balanced, and the forces cancel.
+
+6
+00:00:21.691 --> 00:00:27.370
+Heat the crystal, and the forces wake up.
+Here, magnesium oxide at five hundred
+
+7
+00:00:27.220 --> 00:00:29.190
+kelvin, computed with DFT.
+
+8
+00:00:29.840 --> 00:00:34.851
+Each atom is pushed in three directions: one
+thousand five hundred and thirty-six
+
+9
+00:00:34.701 --> 00:00:36.951
+numbers, against one single energy.
+
+10
+00:00:37.601 --> 00:00:41.768
+So forces carry far more information about
+the shape of the landscape.
+
+11
+00:00:42.418 --> 00:00:47.899
+A good model must respect symmetry. Rotate
+the crystal, and the forces must rotate with
+
+12
+00:00:47.749 --> 00:00:48.083
+it.
+
+13
+00:00:48.733 --> 00:00:53.374
+The trick: build the energy only from
+quantities that do not change when you
+
+14
+00:00:53.224 --> 00:00:55.383
+rotate, like distances and angles.
+
+15
+00:00:56.033 --> 00:01:00.550
+Then take its slope. The forces come out
+rotating correctly, automatically.
+
+16
+00:01:01.200 --> 00:01:06.159
+Training is arrow against arrow. DFT in
+white, the network in blue. Where they
+
+17
+00:01:06.009 --> 00:01:07.947
+disagree, the weights change.
+
+18
+00:01:08.597 --> 00:01:13.986
+But a force is already a slope. So training
+needs the slope of a slope, which automatic
+
+19
+00:01:13.836 --> 00:01:15.311
+differentiation gives.
+
+20
+00:01:15.961 --> 00:01:20.688
+Stress is a force too: how the crystal
+pushes back when it is squeezed. It teaches
+
+21
+00:01:20.538 --> 00:01:22.809
+the model about the shape of the cell.
+
+22
+00:01:23.459 --> 00:01:28.012
+That is why the lessons include stretched
+and sheared crystals, not only hot ones.
+
+23
+00:01:28.662 --> 00:01:33.642
+Then the forces move the atoms. Force,
+acceleration, motion, again and again.
+
+24
+00:01:34.292 --> 00:01:38.148
+Every step: forces from the network, move
+the atoms, and repeat.
+
+25
+00:01:38.798 --> 00:01:41.462
+New Materials Lab. University of Seville.

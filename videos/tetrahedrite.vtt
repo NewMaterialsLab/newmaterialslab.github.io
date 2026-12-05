@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:02.695
+Some crystals do not sit still.
+
+2
+00:00:04.500 --> 00:00:08.249
+Tetrahedrite: a mineral made of copper,
+antimony and sulfur.
+
+3
+00:00:08.899 --> 00:00:12.311
+Some of its copper atoms sit in a flat
+triangle of sulfur.
+
+4
+00:00:12.961 --> 00:00:16.656
+But its energy has two valleys, one above
+the plane and one below.
+
+5
+00:00:17.306 --> 00:00:20.228
+So the copper atom hops from one valley to
+the other.
+
+6
+00:00:20.878 --> 00:00:24.940
+These are snapshots of the crystal from
+fifty to six hundred kelvin.
+
+7
+00:00:25.590 --> 00:00:30.553
+This breaks the usual theory of phonons,
+which assumes every atom rests at the bottom
+
+8
+00:00:30.403 --> 00:00:31.232
+of a valley.
+
+9
+00:00:31.882 --> 00:00:36.841
+Here, the resting point is a hill, and the
+harmonic guess returns an imaginary
+
+10
+00:00:36.691 --> 00:00:37.457
+frequency.
+
+11
+00:00:38.107 --> 00:00:43.630
+At real temperature the crystal is perfectly
+fine. It just moves. So we simulate the
+
+12
+00:00:43.480 --> 00:00:44.525
+motion itself.
+
+13
+00:00:45.175 --> 00:00:49.707
+Every step, the network gives the forces,
+the atoms move, and it starts again.
+
+14
+00:00:50.357 --> 00:00:53.310
+Rattling atoms disturb the waves that carry
+heat.
+
+15
+00:00:53.960 --> 00:00:59.497
+And low heat conduction is exactly what
+thermoelectric materials need, to turn waste
+
+16
+00:00:59.347 --> 00:01:00.908
+heat into electricity.
+
+17
+00:01:01.558 --> 00:01:06.259
+But first, our network must learn this
+crystal, from lessons at many temperatures
+
+18
+00:01:06.109 --> 00:01:07.158
+and many shapes.
+
+19
+00:01:07.808 --> 00:01:10.298
+Work in progress. The answers will come.
+
+20
+00:01:10.948 --> 00:01:13.612
+New Materials Lab. University of Seville.

@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.952
+How do you teach a computer the forces
+between atoms?
+
+2
+00:00:04.602 --> 00:00:09.638
+Start from what we trust: quantum mechanics.
+Density functional theory solves the
+
+3
+00:00:09.488 --> 00:00:11.991
+electrons for any arrangement of atoms.
+
+4
+00:00:12.641 --> 00:00:17.515
+It is accurate, but slow. Its cost grows
+with the cube of the number of atoms.
+
+5
+00:00:18.165 --> 00:00:20.955
+Far too slow to watch heat move through a
+crystal.
+
+6
+00:00:21.605 --> 00:00:24.215
+So we let DFT teach a much faster model.
+
+7
+00:00:24.865 --> 00:00:29.645
+First, a library of examples: crystals hot
+and cold, stretched and sheared.
+
+8
+00:00:30.295 --> 00:00:35.995
+Every example is a lesson: positions in,
+energy and forces out. One in five is kept
+
+9
+00:00:35.845 --> 00:00:37.399
+hidden, for the exam.
+
+10
+00:00:38.049 --> 00:00:42.439
+Now, what does one atom see? Its neighbours,
+up to seven ångströms away.
+
+11
+00:00:43.089 --> 00:00:48.574
+How far away they are, and at what angles.
+Radial and angular functions turn this into
+
+12
+00:00:48.424 --> 00:00:49.070
+numbers.
+
+13
+00:00:49.720 --> 00:00:53.832
+These numbers do not change if the crystal
+is rotated or shifted.
+
+14
+00:00:54.482 --> 00:00:59.417
+They feed a small neural network, one for
+each element. Out comes one number: the
+
+15
+00:00:59.267 --> 00:01:00.599
+energy of that atom.
+
+16
+00:01:01.249 --> 00:01:03.986
+Add them all, and you have the energy of the
+crystal.
+
+17
+00:01:04.636 --> 00:01:07.815
+And the force on each atom is the slope of
+that energy.
+
+18
+00:01:08.465 --> 00:01:12.321
+Training compares the network with DFT, and
+corrects its weights.
+
+19
+00:01:12.971 --> 00:01:18.886
+First with Adam: fast, noisy steps. Then
+with L-BFGS: fewer, smarter steps that use
+
+20
+00:01:18.736 --> 00:01:20.761
+the curvature of the error.
+
+21
+00:01:21.411 --> 00:01:25.134
+Each lesson is graded on energy, forces and
+stress, together.
+
+22
+00:01:25.784 --> 00:01:28.809
+Then comes the exam: crystals it has never
+seen.
+
+23
+00:01:29.459 --> 00:01:35.447
+If it passes, it can run molecular dynamics,
+far larger and longer than DFT could ever
+
+24
+00:01:35.297 --> 00:01:35.719
+run.
+
+25
+00:01:36.369 --> 00:01:38.980
+From quantum mechanics, to atoms in motion.
+
+26
+00:01:39.630 --> 00:01:42.294
+New Materials Lab. University of Seville.
