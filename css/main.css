@@ -1088,3 +1088,11 @@ p, li, dd, figcaption { text-wrap: pretty; }
     .motion .word > span, .motion .hero--video .hero__text, .motion .hero--video .hero__text > *, .motion .hero__meta, .motion .page-hero__text > *, .motion .page-hero .emblem circle, .motion .hero--video .hero__bg { animation: none; }
 }
 @media print { .motion .reveal, .motion .section__head.reveal > * { opacity: 1; transform: none; } }
+
+/* videos v2: the paper films under their own head, links to each paper and its topic */
+.clips__head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: clamp(80px, 10vw, 128px) 0 0; text-align: center; }
+.clips__head p { max-width: 40em; color: var(--muted); font-size: clamp(1.06rem, 1.6vw, 1.24rem); line-height: 1.45; }
+.clip h3 { font-size: clamp(2.1rem, 4.6vw, 3.5rem); line-height: 1.1; letter-spacing: -0.01em; }
+.clip__cite { color: var(--ink); white-space: nowrap; }
+.clip__links { justify-content: center; margin-top: 8px; }
+.work .watches { margin: 10px 0 2px; }

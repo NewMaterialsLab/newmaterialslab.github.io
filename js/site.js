@@ -135,12 +135,16 @@
             });
         });
         search.addEventListener('input', apply);
+        var wanted = new URLSearchParams(location.search).get('topic');
+        if (wanted && document.querySelector('.filters [data-filter="topic"][data-value="' + wanted.replace(/[^a-z]/g, '') + '"]')) { press('topic', wanted.replace(/[^a-z]/g, '')); }
         reset.addEventListener('click', function () {
             search.value = '';
             Object.keys(groups).forEach(function (group) { press(group, 'all'); });
             apply();
         });
         apply();
+        var target = wanted && location.hash && document.getElementById(location.hash.slice(1));
+        if (target) { target.scrollIntoView(); }
     }
 })();
 

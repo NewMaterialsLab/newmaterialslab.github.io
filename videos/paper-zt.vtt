@@ -1,0 +1,88 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.738
+How do you find the best thermoelectric in a
+whole family of materials?
+
+2
+00:00:05.388 --> 00:00:10.917
+Thermoelectric materials turn heat into
+electricity. How well they do it comes down
+
+3
+00:00:10.767 --> 00:00:13.509
+to one number, the figure of merit, Z T.
+
+4
+00:00:14.159 --> 00:00:18.932
+It combines three transport properties: the
+Seebeck coefficient, the electrical
+
+5
+00:00:18.782 --> 00:00:21.448
+conductivity, and the thermal conductivity.
+
+6
+00:00:22.098 --> 00:00:27.669
+Many variables change Z T, so making and
+measuring every sample is neither cheap nor
+
+7
+00:00:27.519 --> 00:00:27.992
+fast.
+
+8
+00:00:28.642 --> 00:00:33.730
+This work combined, for the first time, new
+ab initio methods for transport with machine
+
+9
+00:00:33.580 --> 00:00:36.031
+learning and a high-throughput framework.
+
+10
+00:00:36.681 --> 00:00:41.978
+It was applied to a whole family: the binary
+skutterudites, well-known thermoelectric
+
+11
+00:00:41.828 --> 00:00:42.644
+candidates.
+
+12
+00:00:43.294 --> 00:00:49.285
+Each one is built from metal atoms inside
+octahedra of pnictogen atoms, which leave
+
+13
+00:00:49.135 --> 00:00:50.552
+large empty cages.
+
+14
+00:00:51.202 --> 00:00:55.730
+The result connects Z T with what
+experimentalists control: carrier
+
+15
+00:00:55.580 --> 00:01:00.696
+concentration and grain size during
+synthesis, and temperature in operation.
+
+16
+00:01:01.346 --> 00:01:06.903
+And it explains the physical and chemical
+driving forces that push Z T up, for both
+
+17
+00:01:06.753 --> 00:01:08.727
+p-type and n-type materials.
+
+18
+00:01:09.377 --> 00:01:13.094
+Accurate transport predictions, for large
+chemical spaces.
+
+19
+00:01:13.744 --> 00:01:16.407
+New Materials Lab. University of Seville.

@@ -1,0 +1,109 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.348
+How do you predict what a crystal does when
+it gets really hot?
+
+2
+00:00:04.998 --> 00:00:09.900
+The standard tool is the quasiharmonic
+approximation, combined with density
+
+3
+00:00:09.750 --> 00:00:11.041
+functional theory.
+
+4
+00:00:11.691 --> 00:00:15.820
+It predicts phase diagrams, elastic
+properties, and structures at any
+
+5
+00:00:15.670 --> 00:00:17.262
+temperature and pressure.
+
+6
+00:00:17.912 --> 00:00:22.991
+But at high temperature it goes wrong: its
+rough treatment of anharmonicity predicts
+
+7
+00:00:22.841 --> 00:00:23.989
+spurious volumes.
+
+8
+00:00:24.639 --> 00:00:30.091
+And it cannot describe structures that only
+exist because their atoms move: dynamically
+
+9
+00:00:29.941 --> 00:00:31.188
+stabilized phases.
+
+10
+00:00:31.838 --> 00:00:37.546
+The new method has four ingredients. First,
+force constants to any order, from randomly
+
+11
+00:00:37.396 --> 00:00:42.529
+displaced structures and regularized
+regression. Second, effective frequencies
+
+12
+00:00:42.379 --> 00:00:44.254
+that depend on temperature.
+
+13
+00:00:44.904 --> 00:00:50.548
+Third, Allen's quasiparticle theory, which
+turns those frequencies into the anharmonic
+
+14
+00:00:50.398 --> 00:00:54.573
+entropy. Fourth, a simple Debye-like model
+for everything else.
+
+15
+00:00:55.223 --> 00:01:01.039
+It is conceptually simple, costs about as
+much as the quasiharmonic approximation with
+
+16
+00:01:00.889 --> 00:01:05.585
+more supercell calculations, and includes
+anharmonicity to any order.
+
+17
+00:01:06.235 --> 00:01:10.914
+It agrees with the quasiharmonic
+approximation when cold, and removes the
+
+18
+00:01:10.764 --> 00:01:14.823
+blowout when hot, recovering the behaviour
+seen in experiments.
+
+19
+00:01:15.473 --> 00:01:21.553
+It was shown on magnesium oxide and calcium
+oxide, two minerals that matter for geology.
+
+20
+00:01:22.203 --> 00:01:27.917
+And on cubic strontium titanate, a phase
+that the quasiharmonic approximation cannot
+
+21
+00:01:27.767 --> 00:01:28.381
+handle.
+
+22
+00:01:29.031 --> 00:01:32.489
+A new tool for geochemistry and materials
+discovery.
+
+23
+00:01:33.139 --> 00:01:35.803
+New Materials Lab. University of Seville.

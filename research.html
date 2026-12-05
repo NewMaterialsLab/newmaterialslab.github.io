@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=eb7c2a4bf0">
+    <link rel="stylesheet" href="css/main.css?v=94b71043f8">
     <script>
         document.documentElement.classList.add('js'); if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('motion'); }
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -76,8 +76,8 @@
                     <div><dt>We build</dt><dd>New structures, interatomic potentials and a simulation pipeline</dd></div>
                 </dl>
                 <figure class="vidbox" data-list="pipeline forces phonons green-kubo">
-                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/pipeline-h.mp4" poster="videos/pipeline-h.jpg" data-key="pipeline" aria-label="Video: How a neural-network potential is made"></video>
-                    <figcaption class="fig__caption">How the methods behind this work operate, in four explainers of about two minutes each, made with <a href="https://www.anthropic.com/claude">Claude</a>. <a href="videos.html">All videos</a></figcaption>
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/pipeline-h.mp4" poster="videos/pipeline-h.jpg" data-key="pipeline" aria-label="Video: How a neural-network potential is made"><track kind="captions" srclang="en" label="English" src="videos/pipeline.vtt"></video>
+                    <figcaption class="fig__caption">How the methods behind this work operate, in four short explainers, made with <a href="https://www.anthropic.com/claude">Claude</a>. <a href="videos.html">All videos</a></figcaption>
                 </figure>
             </article>
             <article class="article" id="xps">
@@ -112,7 +112,7 @@
                     <figcaption class="fig__caption">Internal references: the same pair of peaks is compared in the experiment and in the calculation, so any shift that affects the whole spectrum cancels. Redrawn from Figure 1 of <a href="https://doi.org/10.1021/acs.jpclett.6c03008">our paper</a>.</figcaption>
                 </figure>
             </article>
-            <article class="article">
+            <article class="article" id="thermoelectrics">
                 <div class="article__text">
                     <h2 data-nav="Thermoelectrics">Thermoelectrics</h2>
                     <p>In our society, more than 66% of generated energy is wasted, most of it as heat. Thermoelectric, TE, devices stand as the most promising technology to recover part of this wasted heat. Traditionally, TE material efficiency is measured by the figure of merit, zT. Reducing lattice thermal conductivity, kl, is probably the most straightforward approach to enhance zT. While most of these models are designed to predict directly one of the quantities that are related to zT, the biggest challenge is to establish connections between real space (atomic structure, chemical composition and microstructure) and reciprocal space properties (transport properties and zT). Our goal is to connect the variables that can be controlled during the design, synthesis and processing of a TE material with their final transport properties and efficiency.</p>
@@ -121,9 +121,9 @@
                     <a class="zoom zoom--cover" href="images/cm_cover_large.jpg" aria-label="Enlarge: Cover of Chemistry of Materials, March 22, 2022, showing a periodic table with the chalcopyrite elements highlighted"><img src="images/cm_cover_small.jpg" alt="Cover of Chemistry of Materials, March 22, 2022, showing a periodic table with the chalcopyrite elements highlighted" width="720" height="957" loading="lazy"></a>
                     <figcaption class="fig__caption">Our work on chalcopyrites on the cover of Chemistry of Materials, March 2022. <a href="images/cm_cover.jpeg">Full-resolution cover</a> (5.5 MB).</figcaption>
                 </figure>
-                <figure class="vidbox" data-list="tetrahedrite phonons">
-                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/tetrahedrite-h.mp4" poster="videos/tetrahedrite-h.jpg" data-key="tetrahedrite" aria-label="Video: When a crystal does not sit still"></video>
-                    <figcaption class="fig__caption">A thermoelectric we are starting to study, and what carries heat in a crystal. Made with <a href="https://www.anthropic.com/claude">Claude</a>. <a href="videos.html">All videos</a></figcaption>
+                <figure class="vidbox" data-list="tetrahedrite phonons paper-zt paper-hes">
+                    <video controls playsinline preload="none" width="1920" height="1080" src="videos/tetrahedrite-h.mp4" poster="videos/tetrahedrite-h.jpg" data-key="tetrahedrite" aria-label="Video: When a crystal does not sit still"><track kind="captions" srclang="en" label="English" src="videos/tetrahedrite.vtt"></video>
+                    <figcaption class="fig__caption">A thermoelectric we are starting to study, what carries heat in a crystal, and two of our thermoelectrics papers explained: <a href="publications.html#pub-zt">the ZT of the binary skutterudites</a> and <a href="publications.html#pub-hes">high-entropy skutterudites</a>. Made with <a href="https://www.anthropic.com/claude">Claude</a>. <a href="videos.html">All videos</a></figcaption>
                 </figure>
             </article>
             <article class="article">
@@ -220,9 +220,9 @@
         </div>
     </footer>
 
-    <script src="js/site.js?v=ad8f202e0d" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=09887e3fb3" onerror="document.documentElement.classList.add('js-failed')"></script>
 
-    <script src="js/videos.js?v=a461f017fa" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/videos.js?v=f60df07d2f" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/molview.js?v=51a50b63c9" onerror="document.documentElement.classList.add('js-failed')"></script>
 </body>
 </html>

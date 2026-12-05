@@ -1,0 +1,118 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.593
+How can random jiggling tell us how well a
+crystal conducts heat?
+
+2
+00:00:05.243 --> 00:00:10.907
+Heat flows from hot to cold. Fourier's law:
+the heat flux equals the conductivity times
+
+3
+00:00:10.757 --> 00:00:12.492
+the temperature gradient.
+
+4
+00:00:13.142 --> 00:00:15.524
+But how do you compute the conductivity,
+kappa?
+
+5
+00:00:16.174 --> 00:00:22.235
+An elegant trick, the Green-Kubo formula,
+starts from a crystal in equilibrium: no hot
+
+6
+00:00:22.085 --> 00:00:25.396
+side, no cold side. On average, nothing
+flows.
+
+7
+00:00:26.046 --> 00:00:31.520
+But atoms fluctuate. At every instant, a
+tiny heat current flows, one way or another.
+
+8
+00:00:32.170 --> 00:00:37.225
+On average it is zero. But it has a memory:
+compare the current now with the current a
+
+9
+00:00:37.075 --> 00:00:37.966
+moment later.
+
+10
+00:00:38.616 --> 00:00:41.606
+If the memory fades quickly, heat is
+scattered quickly.
+
+11
+00:00:42.256 --> 00:00:45.012
+If it lasts, heat travels far before it is
+scattered.
+
+12
+00:00:45.662 --> 00:00:48.633
+Add up all that memory, and you have the
+conductivity.
+
+13
+00:00:49.283 --> 00:00:54.353
+In symbols: the volume, the temperature and
+the Boltzmann constant set the scale. The
+
+14
+00:00:54.203 --> 00:00:56.494
+integral of the memory does the rest.
+
+15
+00:00:57.144 --> 00:01:01.043
+A deep idea: how a system fluctuates tells
+you how it responds.
+
+16
+00:01:01.693 --> 00:01:06.936
+The price is noise. The running integral
+rises to a plateau, and then the noise takes
+
+17
+00:01:06.786 --> 00:01:07.236
+over.
+
+18
+00:01:07.886 --> 00:01:12.425
+So we run it several times from different
+starting points, and average. The noise
+
+19
+00:01:12.275 --> 00:01:12.858
+shrinks.
+
+20
+00:01:13.508 --> 00:01:18.351
+Other routes exist. Heat one side, cool the
+other, and measure the flow directly.
+
+21
+00:01:19.001 --> 00:01:22.287
+Or push gently on every atom, and measure
+the response.
+
+22
+00:01:22.937 --> 00:01:28.219
+Each route has its price: size, force, or
+noise. Making them agree is part of the
+
+23
+00:01:28.069 --> 00:01:28.536
+work.
+
+24
+00:01:29.186 --> 00:01:31.079
+Heat is noise. Listen to it.
+
+25
+00:01:31.729 --> 00:01:34.393
+New Materials Lab. University of Seville.
