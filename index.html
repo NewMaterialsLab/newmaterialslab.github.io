@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=94b71043f8">
+    <link rel="stylesheet" href="css/main.css?v=dbe34f472b">
     <script>
         document.documentElement.classList.add('js'); if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('motion'); }
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -231,78 +231,86 @@
             <div class="container">
                 <div class="section__head section__head--split">
                     <div><p class="eyebrow"><span>05</span>Selected work</p><h2>Publications</h2></div>
-                    <p>Our most relevant works, with the files you can download. The full list has all 57 publications with their abstracts.</p>
+                    <p>Five of our papers, each explained in a short film. The full list has all 57 publications with their abstracts, and <a href="videos.html">the videos page</a> has all our films.</p>
                 </div>
                 <ul class="works">
                     <li class="work">
-                        <div class="work__meta"><strong>2026</strong><span>The Journal of Physical Chemistry Letters</span></div>
+                        <div class="work__meta"><strong>2026</strong><span>PRX Energy</span></div>
                         <div class="work__body">
-                            <h3><a href="https://doi.org/10.1021/acs.jpclett.6c03008">Reconciling XPS Simulations and Experiments: New Approaches to Quantify and Minimize Core Level Binding Energy Errors in the Development of New Standards</a></h3>
-                            <p>Comparing peak separations within the same molecule removes the experimental charge-referencing error, so the uncertainty of each computational method can be measured. The best approach predicts O 1s to C 1s separations within 0.23 eV and guides the fit of real spectra.</p>
-                            <ul class="tags"><li class="tag">XPS</li></ul>
+                            <h3><a href="https://doi.org/10.1103/qd4g-95cf">High-Entropy Skutterudites as Thermoelectrics: Potential Synthesizability, Enhanced Stability, and Band Convergence via the Cocktail Effect</a></h3>
+                            <p>Which high-entropy skutterudites could be made, why mixing metals makes them more stable, and how iron, nickel and cobalt together make the bands converge: the cocktail effect.</p>
+                            <ul class="tags"><li class="tag">Thermoelectrics</li></ul>
+                            <figure class="vidbox work__video">
+                                <video controls playsinline preload="none" width="1920" height="1080" src="videos/paper-hes-h.mp4" poster="videos/paper-hes-h.jpg" data-key="paper-hes" aria-label="Video: A cocktail of metals for thermoelectrics"><track kind="captions" srclang="en" label="English" src="videos/paper-hes.vtt"></video>
+                            </figure>
                             <div class="button-row">
-                                <a class="button button--small" href="RES/xps_core_level_binding_energies_2026.pdf" download>Download the paper (PDF, 3.5 MB)</a>
-                                <a class="button button--ghost button--small" href="https://doi.org/10.5281/zenodo.16335623">Data on Zenodo</a>
-                                <a class="button button--ghost button--small" href="results.html#xps-methods">Explore the results</a>
-                                <a class="button button--ghost button--small" href="https://doi.org/10.1021/acs.jpclett.6c03008">Read the article</a>
+                                <a class="button button--ghost button--small" href="https://doi.org/10.1103/qd4g-95cf">Read the article</a>
+                                <a class="button button--ghost button--small" href="publications.html#pub-hes">In our publications</a>
+                                <a class="button button--ghost button--small" href="research.html#thermoelectrics">Topic: Thermoelectrics</a>
                             </div>
                         </div>
                     </li>
                     <li class="work">
-                        <div class="work__meta"><strong>2022</strong><span>Journal of Materials Chemistry A</span></div>
+                        <div class="work__meta"><strong>2024</strong><span>npj Computational Materials</span></div>
                         <div class="work__body">
-                            <h3><a href="https://pubs.rsc.org/en/content/articlehtml/2022/ta/d2ta02180c">Unraveling the role of chemical composition in the lattice thermal conductivity of oxychalcogenides as thermoelectric materials</a></h3>
-                            <p>Machine learning and first-principles calculations link the lattice thermal conductivity of oxychalcogenides to their chemical composition, and point to BiOAgSe and BiOAg<sub>0.5</sub>Cu<sub>0.5</sub>Se as promising thermoelectric materials.</p>
+                            <h3><a href="https://doi.org/10.1038/s41524-024-01447-8">Thermodynamics of solids including anharmonicity through quasiparticle theory</a></h3>
+                            <p>Quasiparticle theory brings anharmonicity into the thermodynamics of solids at the cost of the quasiharmonic approximation, and follows experiment where that approximation fails: MgO, CaO and cubic SrTiO<sub>3</sub>.</p>
+                            <ul class="tags"><li class="tag">Theory and methods</li></ul>
+                            <figure class="vidbox work__video">
+                                <video controls playsinline preload="none" width="1920" height="1080" src="videos/paper-qp-h.mp4" poster="videos/paper-qp-h.jpg" data-key="paper-qp" aria-label="Video: Hot crystals beyond the harmonic picture"><track kind="captions" srclang="en" label="English" src="videos/paper-qp.vtt"></video>
+                            </figure>
+                            <div class="button-row">
+                                <a class="button button--ghost button--small" href="https://doi.org/10.1038/s41524-024-01447-8">Read the article</a>
+                                <a class="button button--ghost button--small" href="publications.html#pub-qp">In our publications</a>
+                                <a class="button button--ghost button--small" href="publications.html?topic=methods">Topic: Theory and methods</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <div class="work__meta"><strong>2024</strong><span>ACS Applied Materials &amp; Interfaces</span></div>
+                        <div class="work__body">
+                            <h3><a href="https://doi.org/10.1021/acsami.3c15741">High-Throughput Prediction of the Thermal and Electronic Transport Properties of Large Physical and Chemical Spaces Accelerated by Machine Learning: Charting the ZT of Binary Skutterudites</a></h3>
+                            <p>Ab initio calculations, machine learning and high-throughput methods predict the transport properties and ZT of the binary skutterudites, linked to composition, carrier concentration, grain size and temperature.</p>
                             <ul class="tags"><li class="tag">Thermoelectrics</li><li class="tag">Machine learning</li></ul>
+                            <figure class="vidbox work__video">
+                                <video controls playsinline preload="none" width="1920" height="1080" src="videos/paper-zt-h.mp4" poster="videos/paper-zt-h.jpg" data-key="paper-zt" aria-label="Video: Charting the ZT of a whole family"><track kind="captions" srclang="en" label="English" src="videos/paper-zt.vtt"></video>
+                            </figure>
                             <div class="button-row">
-                                <a class="button button--small" href="RES/manuscript.pdf" download>Download manuscript (PDF, 1.8 MB)</a>
-                                <a class="button button--ghost button--small" href="https://pubs.rsc.org/en/content/articlehtml/2022/ta/d2ta02180c">Read the article</a>
+                                <a class="button button--ghost button--small" href="https://doi.org/10.1021/acsami.3c15741">Read the article</a>
+                                <a class="button button--ghost button--small" href="publications.html#pub-zt">In our publications</a>
+                                <a class="button button--ghost button--small" href="research.html#thermoelectrics">Topic: Thermoelectrics</a>
                             </div>
                         </div>
                     </li>
                     <li class="work">
-                        <div class="work__meta"><strong>2022</strong><span>Chemistry of Materials</span></div>
+                        <div class="work__meta"><strong>2022</strong><span>ACS Catalysis</span></div>
                         <div class="work__body">
-                            <h3><a href="https://pubs.acs.org/doi/full/10.1021/acs.chemmater.2c00336">Charting the Lattice Thermal Conductivities of I–III–VI<sub>2</sub> Chalcopyrite Semiconductors</a></h3>
-                            <p>Lattice thermal conductivities of 20 chalcopyrite semiconductors, obtained with machine-learning regression of the force constants at one to two orders of magnitude lower computational cost.</p>
-                            <ul class="tags"><li class="tag">Thermoelectrics</li><li class="tag">Machine learning</li></ul>
+                            <h3><a href="https://doi.org/10.1021/acscatal.2c03823">Conversion of CO<sub>2</sub> to Methanol and Ethanol on Pt/CeO<sub><i>x</i></sub>/TiO<sub>2</sub>(110): Enabling Role of Water in C–C Bond Formation</a></h3>
+                            <p>Platinum and ceria nanoparticles on titania turn CO<sub>2</sub> and hydrogen into methanol and, when water is added, into ethanol: water becomes a partner in making C–C bonds.</p>
+                            <ul class="tags"><li class="tag">Catalysis</li></ul>
+                            <figure class="vidbox work__video">
+                                <video controls playsinline preload="none" width="1920" height="1080" src="videos/paper-co2-h.mp4" poster="videos/paper-co2-h.jpg" data-key="paper-co2" aria-label="Video: Turning CO₂ into alcohols"><track kind="captions" srclang="en" label="English" src="videos/paper-co2.vtt"></video>
+                            </figure>
                             <div class="button-row">
-                                <a class="button button--ghost button--small" href="https://pubs.acs.org/doi/full/10.1021/acs.chemmater.2c00336">Read the article</a>
+                                <a class="button button--ghost button--small" href="https://doi.org/10.1021/acscatal.2c03823">Read the article</a>
+                                <a class="button button--ghost button--small" href="publications.html#pub-co2">In our publications</a>
+                                <a class="button button--ghost button--small" href="publications.html?topic=catalysis">Topic: Catalysis</a>
                             </div>
                         </div>
                     </li>
                     <li class="work">
-                        <div class="work__meta"><strong>2021</strong><span>ACS Applied Materials &amp; Interfaces</span></div>
+                        <div class="work__meta"><strong>2019</strong><span>ACS Catalysis</span></div>
                         <div class="work__body">
-                            <h3><a href="https://pubs.acs.org/doi/10.1021/acsami.1c08832">High-Throughput Screening of the Thermoelastic Properties of Ultrahigh-Temperature Ceramics</a></h3>
-                            <p>A high-throughput framework that predicts how elastic constants change with temperature at roughly 80% lower computational cost, applied to borides, carbides and nitrides of Ti, Zr and Hf.</p>
-                            <ul class="tags"><li class="tag">Ceramics</li></ul>
+                            <h3><a href="https://doi.org/10.1021/acscatal.9b03922">Water–Gas Shift Reaction on K/Cu(111) and Cu/K/TiO<sub>2</sub>(110) Surfaces: Alkali Promotion of Water Dissociation and Production of H<sub>2</sub></a></h3>
+                            <p>Potassium on copper, and at the interface between copper and titania, makes water split easily and lowers the barrier of the water–gas shift reaction, which turns carbon monoxide and water into hydrogen.</p>
+                            <ul class="tags"><li class="tag">Catalysis</li><li class="tag">Surfaces and nanostructures</li></ul>
+                            <figure class="vidbox work__video">
+                                <video controls playsinline preload="none" width="1920" height="1080" src="videos/paper-wgs-h.mp4" poster="videos/paper-wgs-h.jpg" data-key="paper-wgs" aria-label="Video: A pinch of potassium for hydrogen"><track kind="captions" srclang="en" label="English" src="videos/paper-wgs.vtt"></video>
+                            </figure>
                             <div class="button-row">
-                                <a class="button button--small" href="UHTCs_data.tar" download>Download data (235 kB)</a>
-                                <a class="button button--ghost button--small" href="downloads.html#explorer">Explore the data</a>
-                                <a class="button button--ghost button--small" href="https://pubs.acs.org/doi/10.1021/acsami.1c08832">Read the article</a>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="work">
-                        <div class="work__meta"><strong>2022</strong><span>Machine Learning in Materials Informatics: Methods and Applications</span></div>
-                        <div class="work__body">
-                            <h3><a href="https://pubs.acs.org/doi/full/10.1021/bk-2022-1416.ch001">Machine Learning Approaches for Accelerating the Discovery of Thermoelectric Materials</a></h3>
-                            <p>An overview of how machine learning is used to investigate thermoelectric behaviour and find new candidate materials, with the main trends, open challenges and outlook.</p>
-                            <ul class="tags"><li class="tag">Thermoelectrics</li><li class="tag">Machine learning</li></ul>
-                            <div class="button-row">
-                                <a class="button button--ghost button--small" href="https://pubs.acs.org/doi/full/10.1021/bk-2022-1416.ch001">Read the article</a>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="work">
-                        <div class="work__meta"><strong>2019</strong><span>Journal of Materials Chemistry A</span></div>
-                        <div class="work__body">
-                            <h3><a href="https://pubs.rsc.org/en/content/articlelanding/2019/ta/c9ta11820a/unauth#!divAbstract">Photo-sensitizing thin-film ferroelectric oxides using materials databases and high-throughput calculations</a></h3>
-                            <p>A high-throughput search of materials databases for substrates that reduce the band gap of KNbO<sub>3</sub> thin films while keeping their polarization, for ferroelectric solar cells.</p>
-                            <ul class="tags"><li class="tag">Solar cells</li></ul>
-                            <div class="button-row">
-                                <a class="button button--ghost button--small" href="https://pubs.rsc.org/en/content/articlelanding/2019/ta/c9ta11820a/unauth#!divAbstract">Read the article</a>
+                                <a class="button button--ghost button--small" href="https://doi.org/10.1021/acscatal.9b03922">Read the article</a>
+                                <a class="button button--ghost button--small" href="publications.html#pub-wgs">In our publications</a>
+                                <a class="button button--ghost button--small" href="publications.html?topic=catalysis">Topic: Catalysis</a>
                             </div>
                         </div>
                     </li>
