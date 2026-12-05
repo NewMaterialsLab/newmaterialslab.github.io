@@ -1096,3 +1096,4 @@ p, li, dd, figcaption { text-wrap: pretty; }
 .clip__cite { color: var(--ink); white-space: nowrap; }
 .clip__links { justify-content: center; margin-top: 8px; }
 .work .watches { margin: 10px 0 2px; }
+.work__video { max-width: none; margin: 8px 0 4px; }
