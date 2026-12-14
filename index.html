@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap">
-    <link rel="stylesheet" href="css/main.css?v=dbe34f472b">
+    <link rel="stylesheet" href="css/main.css?v=233bf0cbb5">
     <script>
         document.documentElement.classList.add('js'); if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('motion'); }
         try { var t = localStorage.getItem('nml-theme'); if (t) { document.documentElement.setAttribute('data-theme', t); } } catch (e) {}
@@ -25,6 +25,7 @@
                 New Materials Lab
             </a>
             <nav class="site-nav" id="site-nav" aria-label="Main">
+                <a href="index.html#mission">About us</a>
                 <a href="research.html">Research</a>
                 <a href="index.html#now">Current work</a>
                 <a href="results.html">Results</a>
@@ -57,21 +58,10 @@
                     <p class="eyebrow">New Materials Lab</p>
                     <h1>Computational Materials Science</h1>
                     <p class="hero__place">At the University of Seville</p>
-                    <p class="hero__lead">We design and optimize new materials with computer simulations. Right now we study how heat crosses the boundaries between crystal grains.</p>
-                    <div class="button-row">
-                        <a class="button" href="#now">See current work</a>
-                        <a class="more" href="downloads.html">Browse downloads</a>
-                    </div>
                     <p class="watches"><a class="watch" href="videos.html#lab" data-video="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"></path></svg>Watch the introduction, with sound<span>1:09</span></a></p>
                 </div>
             </div>
             <div class="container hero__meta">
-                <dl class="hero__stats">
-                    <div><dt>Publications</dt><dd><a href="publications.html">57</a></dd></div>
-                    <div><dt>Thermoelectrics papers</dt><dd><a href="publications.html?topic=thermo" aria-label="17 papers on thermoelectrics">17</a></dd></div>
-                    <div><dt>Catalysis papers</dt><dd><a href="publications.html?topic=catalysis" aria-label="15 papers on catalysis">15</a></dd></div>
-                    <div><dt>Researchers</dt><dd><a href="#people">9</a></dd></div>
-                </dl>
                 <button type="button" class="hero__pause js-only" id="hero-pause" aria-pressed="false">
                     <svg class="hero__pause-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 3h2v10H5zM9 3h2v10H9z"></path></svg>
                     <svg class="hero__play-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 3v10l8-5z"></path></svg>
@@ -167,23 +157,45 @@
                 <div class="section__head section__head--split">
                     <div><p class="eyebrow"><span>03</span>Who we are</p><h2>About Us</h2></div>
                 </div>
-                <div class="split">
-                <figure class="fig stage-3d" id="fig-cluster">
-                    <div class="molview-box js-only">
-                        <canvas class="molview molview--tall" data-structure="cluster" tabindex="0" role="img" aria-label="Rotatable 3D model of a copper sulfide nanocluster: six sulfur atoms form an octahedron, twelve copper atoms bridge its edges, and each copper carries a methylamine ligand. Drag or use the arrow keys to rotate."></canvas>
-                        <span class="molview-hint" aria-hidden="true">Drag to rotate</span>
-                    </div>
-                    <div class="nojs-only" hidden><img src="images/about-cluster.png" alt="Atomic model of a nanoparticle covered with ligand molecules" width="347" height="335"></div>
-                    <ul class="atom-key"><li><i style="background:#E3D23A"></i>S</li><li><i style="background:#A0642A"></i>Cu</li><li><i style="background:#2638D9"></i>N</li><li><i style="background:#2B2B2B"></i>C</li><li><i style="background:#EDEDED;box-shadow:inset 0 0 0 1px #999"></i>H</li></ul>
-                    <figcaption class="fig__caption">A copper sulfide nanocluster capped with methylamine ligands, rebuilt in 3D from our original picture with standard bond lengths.<span class="js-only"> Drag to spin it; double-click to reset.</span></figcaption>
-                </figure>
-                <div>
-                    <dl class="facts">
-                        <div><dt>Mission</dt><dd>New Materials Lab is an initiative focused on the understanding, design and optimization of new materials using computer simulations.</dd></div>
-                        <div><dt>Approach</dt><dd>The discovery and implementation of new materials and technologies in industry requires the fast and efficient search and prediction of material properties and functionalities. At New Materials Lab, we strive to combine first-principles electronic structure theory and multi-scale methods with the development of robust high-throughput frameworks and data-driven approaches to accelerate materials discovery.</dd></div>
-                        <div><dt>Application</dt><dd>We predict and explore the optoelectronic and temperature-dependent properties of materials related to renewable energies and other technologies with a relevant impact in our society, such as thermoelectricity, solar cells, catalysis or aerospace.</dd></div>
-                    </dl>
-                </div>
+                <div class="about-head"><p>Understanding materials, from fundamentals to applications. We are a Computational Materials Science group at the Universidad de Sevilla.</p></div>
+                <div class="about-grid">
+                    <article class="about-card">
+                        <div class="about-card__top"><span class="about-card__word">What</span><span class="about-card__num">01</span></div>
+                        <div class="about-card__art">
+                            <svg class="about-lattice" width="220" height="132" viewBox="0 0 220 132" role="img" aria-label="A crystal lattice with one new atom highlighted">
+                                <line x1="30" y1="26" x2="190" y2="26"></line><line x1="30" y1="66" x2="190" y2="66"></line><line x1="30" y1="106" x2="190" y2="106"></line>
+                                <line x1="30" y1="26" x2="30" y2="106"></line><line x1="83" y1="26" x2="83" y2="106"></line><line x1="137" y1="26" x2="137" y2="106"></line><line x1="190" y1="26" x2="190" y2="106"></line>
+                                <circle class="atom" cx="30" cy="26" r="7"></circle><circle class="atom" cx="83" cy="26" r="7"></circle><circle class="atom" cx="137" cy="26" r="7"></circle><circle class="atom" cx="190" cy="26" r="7"></circle>
+                                <circle class="atom" cx="30" cy="66" r="7"></circle><circle class="atom" cx="83" cy="66" r="7"></circle><circle class="atom" cx="190" cy="66" r="7"></circle>
+                                <circle class="atom" cx="30" cy="106" r="7"></circle><circle class="atom" cx="83" cy="106" r="7"></circle><circle class="atom" cx="137" cy="106" r="7"></circle><circle class="atom" cx="190" cy="106" r="7"></circle>
+                                <circle class="glow" cx="137" cy="66" r="22"></circle><circle class="new" cx="137" cy="66" r="11"></circle>
+                            </svg>
+                        </div>
+                        <h3>Lead the discovery of new materials</h3>
+                        <p>Our main goal is to lead and guide the discovery of new materials and properties, accelerating their path to deployment in the market.</p>
+                    </article>
+                    <article class="about-card">
+                        <div class="about-card__top"><span class="about-card__word">How</span><span class="about-card__num">02</span></div>
+                        <div class="about-card__art">
+                            <span class="about-pill">High-throughput search</span>
+                            <span class="about-by">powered by</span>
+                            <span class="about-chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse><circle cx="12" cy="12" r="1.6"></circle></svg>Quantum mechanics</span>
+                            <span class="about-plus" aria-hidden="true">+</span>
+                            <span class="about-chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="5" cy="6" r="2"></circle><circle cx="5" cy="18" r="2"></circle><circle cx="19" cy="12" r="2"></circle><circle cx="12" cy="12" r="2"></circle><path d="M7 6.8l3.2 4M7 17.2l3.2-4M14 12h3"></path></svg>AI</span>
+                        </div>
+                        <h3>High-throughput exploration of chemical space</h3>
+                        <p>High-throughput search is the key: we explore large chemical spaces, powered by quantum-mechanical calculations and artificial intelligence.</p>
+                    </article>
+                    <article class="about-card">
+                        <div class="about-card__top"><span class="about-card__word">Why</span><span class="about-card__num">03</span></div>
+                        <div class="about-card__art">
+                            <div class="about-why"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></span>Energy</div>
+                            <div class="about-why"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg></span>Efficiency</div>
+                            <div class="about-why"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"></path><path d="M5 19c3-4 6-7 10-9"></path></svg></span>Sustainability</div>
+                        </div>
+                        <h3>Sustainable materials for energy applications</h3>
+                        <p>We search for materials for energy applications that improve efficiency, with a special focus on sustainability.</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -231,7 +243,7 @@
             <div class="container">
                 <div class="section__head section__head--split">
                     <div><p class="eyebrow"><span>05</span>Selected work</p><h2>Publications</h2></div>
-                    <p>Five of our papers, each explained in a short film. The full list has all 57 publications with their abstracts, and <a href="videos.html">the videos page</a> has all our films.</p>
+                    <p>Five of our papers, each explained in a short film. The full list has every publication with its abstract, and <a href="videos.html">the videos page</a> has all our films.</p>
                 </div>
                 <ul class="works">
                     <li class="work">
@@ -394,7 +406,7 @@
                     <p>New Materials Lab is an initiative focused on the understanding, design and optimization of new materials using computer simulations.</p>
                 </div>
                 <nav class="site-footer__nav" aria-label="Footer">
-                    <div><h2>Explore</h2><ul><li><a href="research.html">Research</a></li><li><a href="results.html">Results</a></li><li><a href="index.html#now">Current work</a></li><li><a href="index.html#people">Team</a></li></ul></div>
+                    <div><h2>Explore</h2><ul><li><a href="index.html#mission">About us</a></li><li><a href="research.html">Research</a></li><li><a href="results.html">Results</a></li><li><a href="index.html#now">Current work</a></li><li><a href="index.html#people">Team</a></li></ul></div>
                     <div><h2>Resources</h2><ul><li><a href="publications.html">Publications</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="videos.html">Explainer films</a></li></ul></div>
                     <div><h2>Follow</h2><ul><li><a href="https://github.com/NewMaterialsLab">GitHub</a></li><li><a href="https://twitter.com/NewMaterialsLab">Twitter</a></li><li><a href="https://www.facebook.com/New-Materials-Lab-204894653644394/">Facebook</a></li></ul></div>
                 </nav>
@@ -411,7 +423,7 @@
         </div>
     </footer>
 
-    <script src="js/site.js?v=09887e3fb3" onerror="document.documentElement.classList.add('js-failed')"></script>
+    <script src="js/site.js?v=9c8d16875a" onerror="document.documentElement.classList.add('js-failed')"></script>
 
     <script src="js/videos.js?v=f60df07d2f" onerror="document.documentElement.classList.add('js-failed')"></script>
     <script src="js/boundary.js?v=74586a93aa" onerror="document.documentElement.classList.add('js-failed')"></script>
