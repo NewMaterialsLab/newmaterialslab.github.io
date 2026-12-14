@@ -117,8 +117,8 @@
                 heading.hidden = !items.some(function (item) { return item.dataset.year === year && !item.hidden; });
             });
             status.textContent = shown === 0
-                ? 'No publications match. Clear the filters to see all ' + items.length + '.'
-                : 'Showing ' + shown + ' of ' + items.length + ' publications.';
+                ? 'No publications match. Clear the filters to see them all.'
+                : (shown === items.length ? 'Showing all publications.' : 'Showing the publications that match.');
             reset.hidden = shown === items.length;
         }
 
@@ -355,4 +355,55 @@
         el.classList.add('reveal');
         io.observe(el);
     });
+
+    /* Spinning 3D logo: the lab's octahedron, drawn on a small canvas in the top bar. */
+    (function () {
+        var img = document.querySelector('.site-header .brand img');
+        if (!img || !document.createElement('canvas').getContext) { return; }
+        var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var canvas = document.createElement('canvas');
+        canvas.className = 'logo3d';
+        canvas.setAttribute('aria-hidden', 'true');
+        img.replaceWith(canvas);
+        var ctx = canvas.getContext('2d');
+        var V = [[0, 1, 0], [0, -1, 0], [1, 0, 0], [-1, 0, 0], [0, 0, 1], [0, 0, -1]];
+        var E = [[0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [1, 3], [1, 4], [1, 5], [2, 4], [4, 3], [3, 5], [5, 2]];
+        var teal = '#1EA0A0', hole = '#061114';
+        function draw(t) {
+            var dpr = window.devicePixelRatio || 1;
+            var s = canvas.clientWidth || 30;
+            if (canvas.width !== Math.round(s * dpr)) { canvas.width = canvas.height = Math.round(s * dpr); }
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            ctx.clearRect(0, 0, s, s);
+            var a = t * 0.0007, tilt = 0.32, ca = Math.cos(a), sa = Math.sin(a), ct = Math.cos(tilt), st = Math.sin(tilt);
+            var r = s * 0.38, c = s / 2;
+            var P = V.map(function (v) {
+                var x = v[0] * ca + v[2] * sa, z = -v[0] * sa + v[2] * ca, y = v[1];
+                var y2 = y * ct - z * st, z2 = y * st + z * ct;
+                return { x: c + x * r, y: c - y2 * r, z: z2 };
+            });
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = teal;
+            ctx.lineWidth = s * 0.055;
+            E.forEach(function (e) {
+                ctx.beginPath(); ctx.moveTo(P[e[0]].x, P[e[0]].y); ctx.lineTo(P[e[1]].x, P[e[1]].y); ctx.stroke();
+            });
+            var items = P.map(function (p) { return { p: p, z: p.z, node: true }; });
+            items.push({ p: { x: c, y: c }, z: 0, node: false });
+            items.sort(function (u, w) { return u.z - w.z; });
+            items.forEach(function (it) {
+                ctx.beginPath();
+                if (it.node) {
+                    ctx.arc(it.p.x, it.p.y, s * (0.085 + 0.015 * it.z), 0, Math.PI * 2);
+                    ctx.fillStyle = hole; ctx.fill(); ctx.lineWidth = s * 0.05; ctx.stroke();
+                } else {
+                    ctx.arc(it.p.x, it.p.y, s * 0.06, 0, Math.PI * 2);
+                    ctx.fillStyle = teal; ctx.fill();
+                }
+            });
+        }
+        if (still) { draw(900); return; }
+        function loop(t) { if (!document.hidden) { draw(t); } window.requestAnimationFrame(loop); }
+        window.requestAnimationFrame(loop);
+    })();
 })();
