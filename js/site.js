@@ -376,7 +376,7 @@
             ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
             ctx.clearRect(0, 0, s, s);
             var a = t * 0.0007, tilt = 0.32, ca = Math.cos(a), sa = Math.sin(a), ct = Math.cos(tilt), st = Math.sin(tilt);
-            var r = s * 0.38, c = s / 2;
+            var r = s * 0.42, c = s / 2, lw = Math.max(1, r * 0.06);
             var P = V.map(function (v) {
                 var x = v[0] * ca + v[2] * sa, z = -v[0] * sa + v[2] * ca, y = v[1];
                 var y2 = y * ct - z * st, z2 = y * st + z * ct;
@@ -384,7 +384,7 @@
             });
             ctx.lineCap = 'round';
             ctx.strokeStyle = teal;
-            ctx.lineWidth = s * 0.055;
+            ctx.lineWidth = lw;
             E.forEach(function (e) {
                 ctx.beginPath(); ctx.moveTo(P[e[0]].x, P[e[0]].y); ctx.lineTo(P[e[1]].x, P[e[1]].y); ctx.stroke();
             });
@@ -394,10 +394,10 @@
             items.forEach(function (it) {
                 ctx.beginPath();
                 if (it.node) {
-                    ctx.arc(it.p.x, it.p.y, s * (0.085 + 0.015 * it.z), 0, Math.PI * 2);
-                    ctx.fillStyle = hole; ctx.fill(); ctx.lineWidth = s * 0.05; ctx.stroke();
+                    ctx.arc(it.p.x, it.p.y, r * (0.155 + 0.01 * it.z), 0, Math.PI * 2);
+                    ctx.fillStyle = hole; ctx.fill(); ctx.lineWidth = lw; ctx.stroke();
                 } else {
-                    ctx.arc(it.p.x, it.p.y, s * 0.06, 0, Math.PI * 2);
+                    ctx.arc(it.p.x, it.p.y, r * 0.09, 0, Math.PI * 2);
                     ctx.fillStyle = teal; ctx.fill();
                 }
             });
